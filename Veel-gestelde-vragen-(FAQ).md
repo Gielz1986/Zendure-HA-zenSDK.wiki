@@ -35,3 +35,8 @@ Hij kijkt elke 4 seconden of hij niet toevallig naar het Flashgeheugen gaat wegs
 
 `For the device, each time the output mode is switched, it will be written to the flash. Why is it written? It is designed to ensure that the device can maintain the last state after power failure. For the new 2025 products, you can find a property called smartMode. Once the value is 1, the ac mode setting will no longer be written to the flash, so the flash life will be much longer.
 Therefore, for linkage in ct mode, smartmode will be 1, and acmode can be set repeatedly to achieve a balance in overall household energy input and output.`
+
+***
+
+### De sensoren zijn soms allemaal niet beschikbaar. API lijkt offline
+Dit kan 2 oorzaken hebben. Of de signaalsterke sensor geeft zwak of slecht aan en je zal het WIFI signaal moeten verbeteren. Of je gebruikt meerdere API calls door bijvoorbeeld de ZenSDK te draaien + de Zendure HA (Fireson).[br][br]
