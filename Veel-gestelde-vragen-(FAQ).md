@@ -18,6 +18,8 @@ In de Zendure zenSDK (Gielz) automatisering zit op veel plekken {% set cap = 240
 ### Kan ik nu mijn 2400 AC blokkeren van het internet.
 Ja zeker het draait 100% lokaal en jij bent de baas.
 
+![alt](https://github.com/Gielz1986/Zendure-HA-zenSDK/blob/main/Images/offline.png)
+
 ***
 
 ### Zendure zenSDK (Gielz) staat op 1-4 seconden kan deze ook naar 1-3 seconden?
