@@ -4,7 +4,7 @@ Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1
 ***
 
 ### Ik wil juist meer/minder opladen of ontladen en dus een correctie toepassen.
-In de Zendure zenSDK (Gielz) automatisering heb je als eind actie bij iedere optie een template. En ook 2 voorwaarde bij optie 3 en 5 om het ingestelde vermogen niet te overschrijven wanneer de doelwaarde het zelfde is. Hier staat {% set correctie = -2 %} bij ontladen en bij laden {% set correctie_export = 40 %} en deze kun je bij ontladen een min waarde bijvoorbeeld -50 geven dan is het doel -50 watt. Kijk gewoon even in de nacht of je vind dat er 5 of 10 watt af moet en speel een beetje met deze waarde. Heb je grotere afwijkingen dan 50 watt bij ontladen dan is dit niet de oplossing maar is de configuratie fout.
+In de Zendure zenSDK (Gielz) automatisering zit op veel plekken {% set correctie = -2 %} bij ontladen en bij laden {% set correctie_export = 40 %} en deze kun je bij ontladen een min waarde bijvoorbeeld -50 geven dan is het doel -50 watt. Kijk gewoon even in de nacht of je vind dat er 5 of 10 watt af moet en speel een beetje met deze waarde. Heb je grotere afwijkingen dan 50 watt bij ontladen dan is dit niet de oplossing maar is de configuratie fout.
 
 ***
 
