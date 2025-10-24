@@ -1,5 +1,7 @@
-### Hoe zou mijn NOM er moeten uitzien als alles goed geconfigureerd is?
+### Hoe zou mijn NOM er uit moeten zien als alles goed geconfigureerd is?
 Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1 seconden data heeft of überhaupt geen data genereert.
+
+![alt](https://github.com/Gielz1986/Zendure-HA-zenSDK/blob/main/Images/NOM.png)
 
 ***
 
