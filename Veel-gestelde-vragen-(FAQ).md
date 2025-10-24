@@ -1,3 +1,25 @@
+### Hoe zou mijn NOM er moeten uitzien als alles goed geconfigureerd is?
+Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1 seconden data heeft of überhaupt geen data genereert.
+
+***
+
+### Ik wil juist meer/minder opladen of ontladen en dus een correctie toepassen.
+In de Zendure zenSDK (Gielz) automatisering heb je als eind actie bij iedere optie een template. En ook 2 voorwaarde bij optie 3 en 5 om het ingestelde vermogen niet te overschrijven wanneer de doelwaarde het zelfde is. Hier staat {% set correctie = -2 %} bij ontladen en bij laden {% set correctie_export = 40 %} en deze kun je bij ontladen een min waarde bijvoorbeeld -50 geven dan is het doel -50 watt. Kijk gewoon even in de nacht of je vind dat er 5 of 10 watt af moet en speel een beetje met deze waarde. Heb je grotere afwijkingen dan 50 watt bij ontladen dan is dit niet de oplossing maar is de configuratie fout.
+
+***
+
+### Ik wil niet op 2400 maximaal opladen of ontladen. Wat nu?
+In de Zendure zenSDK (Gielz) automatisering zit op veel plekken {% set cap = 2400 %} en deze kun je aanpassen naar wat jij wilt. Hij zal nooit meer kunnen ontladen en opladen dan wat jij in de app als maximum hebt ingesteld. Daarom is de beste optie om dit eenmalig goed in te stellen bij installatie in de APP.
+
+***
+
+### Kan ik nu mijn 2400 AC blokkeren van het internet.
+Ja zeker het draait 100% lokaal en jij bent de baas.
+
+***
+
+### Zendure zenSDK (Gielz) staat op 1-4 seconden kan deze ook naar 1-3 seconden?
+Optimale is hier op dit moment 1-4 seconden maar wees vrij om dit aan te passen. Wat je zult zien dat het vermogen van de batterij en de P1 out of sync gaan lopen en het een golfbeweging gaat worden op je P1. Bij bijvoorbeeld de Homewizard PiB hanteren ze standaard 2-4 seconden.
 
 ***
 
