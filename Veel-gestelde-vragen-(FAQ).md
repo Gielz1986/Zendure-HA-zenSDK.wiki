@@ -5,11 +5,6 @@ Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1
 
 ***
 
-### Ik wil niet op 2400 maximaal opladen of ontladen. Wat nu?
-In de Zendure zenSDK (Gielz) automatisering zit op veel plekken {% set cap = 2400 %} en deze kun je aanpassen naar wat jij wilt. Hij zal nooit meer kunnen ontladen en opladen dan wat jij in de app als maximum hebt ingesteld. Daarom is de beste optie om dit eenmalig goed in te stellen bij installatie in de APP.
-
-***
-
 ### Kan ik nu mijn 2400 AC blokkeren van het internet.
 Ja zeker het draait 100% lokaal en jij bent de baas.
 
