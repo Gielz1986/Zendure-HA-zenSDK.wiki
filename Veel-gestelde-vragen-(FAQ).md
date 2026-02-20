@@ -6,6 +6,7 @@ https://gathering.tweakers.net/forum/view_message/82515750
 Op 8 Juni 2025 is alles begonnen met het posten van de eerste sturing genaamd NOM 1.0;
 https://gathering.tweakers.net/forum/list_message/82632088#82632088
 
+***
 
 ### Hoe zou mijn NOM er uit moeten zien als alles goed geconfigureerd is?
 Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1 seconden data heeft of überhaupt geen data genereert.
