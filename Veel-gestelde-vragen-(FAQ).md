@@ -1,9 +1,10 @@
 ### Hoe is deze sturing tot stand gekomen?
-Op 26 Mei 2025 kwam ik er achter dat er bij Zendure gewerkt werd aan een ZenSDK API;
-https://gathering.tweakers.net/forum/view_message/82515502 en https://gathering.tweakers.net/forum/view_message/82515750
+Op 24 Mei 2025 een 2400 AC verkregen met het doel deze lokaal aan te sturen via MQTT. 
+
+Op 26 Mei 2025 kwam ik er achter dat er bij Zendure gewerkt werd aan een ZenSDK API; https://gathering.tweakers.net/forum/view_message/82515502 en https://gathering.tweakers.net/forum/view_message/82515750. Dit had de voorkeur om de simpele reden dat de tussenpersoon MQTT Broker niet meer nodig was.
 
 Op 8 Juni 2025 is alles begonnen met het posten van de eerste sturing genaamd NOM 1.0;
-https://gathering.tweakers.net/forum/list_message/82632088#82632088
+https://gathering.tweakers.net/forum/list_message/82632088#82632088 Wat nu uitgebouwd is tot een volwaardig tool om je batterij netjes zelf aan te sturen.
 
 ***
 
