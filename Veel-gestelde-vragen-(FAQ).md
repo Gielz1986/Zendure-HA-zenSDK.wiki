@@ -34,4 +34,4 @@ Therefore, for linkage in ct mode, smartmode will be 1, and acmode can be set re
 ***
 
 ### De sensoren zijn soms allemaal niet beschikbaar. API lijkt offline
-Dit kan 2 oorzaken hebben. Of de signaalsterke sensor geeft zwak of slecht aan en je zal het WIFI signaal moeten verbeteren. Of je gebruikt meerdere API calls door bijvoorbeeld de ZenSDK te draaien + de Zendure HA (Fireson).[br][br]
+Dit kan 2 oorzaken hebben. Of de signaalsterke sensor geeft zwak of slecht aan en je zal het WIFI signaal moeten verbeteren. Of je gebruikt meerdere API calls door bijvoorbeeld de ZenSDK te draaien + de Zendure HA.
