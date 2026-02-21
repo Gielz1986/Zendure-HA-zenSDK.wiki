@@ -22,11 +22,6 @@ Ja zeker het draait 100% lokaal en jij bent de baas.
 
 ***
 
-### Zendure zenSDK (Gielz) staat op 1-5 seconden kan deze ook naar 1-3 seconden?
-Optimale is hier op dit moment 1-5 seconden maar wees vrij om dit aan te passen. Wat je zult zien dat het vermogen van de batterij en de P1 out of sync gaan lopen en het een golfbeweging gaat worden op je P1. Bij bijvoorbeeld de Homewizard PiB hanteren ze standaard 2-4 seconden.
-
-***
-
 ### Werkt deze API via het Flashgeheugen of het RAM geheugen?
 Hij kijkt elke 4 seconden of hij niet toevallig naar het Flashgeheugen gaat wegschrijven. Als dit het geval is zet de Zendure zenSDK (Gielz) automatisering dit goed tenzij je in de Standby modus staat. In de Standby modus moet smartmode uit staan om te voorkomen dat hij permanent 15-30 watt gaat terugleveren.
 
