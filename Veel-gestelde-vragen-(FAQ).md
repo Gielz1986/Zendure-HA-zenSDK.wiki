@@ -15,6 +15,13 @@ Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1
 
 ***
 
+### Rest_command entiteiten worden niet gevonden na het installeren wat nu?
+Dit is helaas zo nu en dan een bug bij het installeren van rest_commands. Een aantal keer Home Assistant opnieuw opstarten lost dit probleem op. Daarna zullen ze nooit meer verdwijnen.
+
+<img width="717" height="161" alt="image" src="https://github.com/user-attachments/assets/e4851b9b-bb4f-499b-922f-7572e2ac9479" />
+
+***
+
 ### Kan ik nu mijn 2400 AC blokkeren van het internet.
 Ja zeker het draait 100% lokaal en jij bent de baas.
 
