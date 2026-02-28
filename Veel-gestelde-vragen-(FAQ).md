@@ -24,6 +24,20 @@ Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1
 
 ***
 
+### Ik wil zelf de NOM interval die op 5 seconden staat tweaken, kan dit?
+Dit kan zeker. Je kunt de automatisering openklikken en de eerste regel geeft de interval aan. Zet deze eens in plaats van op /5 naar /1. Hopelijk word je niet zeeziek van alle p1 wattage golven! Uit analyse van alle P1 data is gebleken dat 5 seconden optimaal is voor een slimme meter die per seconden data aanlevert. Voor een slimme meter die per 10 seconden data aanlevert zou je dit moeten aanpassen.
+
+```
+alias: Zendure zenSDK (Gielz)
+description: Configuratie Versie April 2026 (20260216)
+triggers:
+  - seconds: /5
+    id: aansturing_trigger
+    trigger: time_pattern
+```
+
+***
+
 ### Rest_command entiteiten worden niet gevonden na het installeren wat nu?
 Dit is helaas zo nu en dan een bug bij het installeren van rest_commands. Een aantal keer Home Assistant opnieuw opstarten lost dit probleem op. Daarna zullen ze nooit meer verdwijnen.
 
