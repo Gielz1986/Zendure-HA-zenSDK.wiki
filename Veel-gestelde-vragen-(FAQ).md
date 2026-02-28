@@ -17,6 +17,11 @@ Kortom: liever één goede release per maand dan drie haastklusjes per week. Sne
 
 ***
 
+### Waarom is dit geen HACS integratie?
+Om een HACS integratie te zijn moet je deze in python schrijven. Voor deze sturing is bewust voor Jinja2 gekozen om een mooie broer te zijn van de officiële HACS integratie. Het grote voordeel is dat je deze sturing makkelijker zelf kan tweaken en daarom is de visie ook 100% zelf controle, 100% zelf aanpasbaar
+
+***
+
 ### Hoe zou mijn NOM er uit moeten zien als alles goed geconfigureerd is?
 Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1 seconden data heeft of überhaupt geen data genereert.
 
