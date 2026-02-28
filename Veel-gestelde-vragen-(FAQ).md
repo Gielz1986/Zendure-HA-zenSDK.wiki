@@ -8,6 +8,15 @@ https://gathering.tweakers.net/forum/list_message/82632088#82632088 Wat nu uitge
 
 ***
 
+### Hoe vaak komen er updates en waar moet ik rekening mee houden?
+De visie is om geen tussentijdse updates uit te brengen, maar te werken met maandelijkse releases. Meestal verschijnt de update in de derde week van de maand. Worden er nieuwe features toegevoegd? Dan starten we direct een testtraject waar je actief aan kunt deelnemen. Zo houden we het samen scherp.
+
+Waarom geen updates tussendoor? Omdat “even snel iets live zetten” in de praktijk vaak betekent dat we er gratis extra bugs bij cadeau doen. En hoewel verrassingen leuk zijn op je verjaardag, zijn ze dat een stuk minder in software.
+
+Kortom: liever één goede release per maand dan drie haastklusjes per week. Snel releasen klinkt stoer, maar stabiel releasen is gewoon slimmer.
+
+***
+
 ### Hoe zou mijn NOM er uit moeten zien als alles goed geconfigureerd is?
 Is het niet zoals onderstaande grafiek dan is de fout 9/10 keer dat je P1 geen 1 seconden data heeft of überhaupt geen data genereert.
 
