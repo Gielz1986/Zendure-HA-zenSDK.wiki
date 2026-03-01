@@ -1,1 +1,1 @@
-Welcome to the Zendure-HA-zenSDK wiki!
+Welkom in de wiki. Klik rechts op het onderdeel wat je wilt inzien.
