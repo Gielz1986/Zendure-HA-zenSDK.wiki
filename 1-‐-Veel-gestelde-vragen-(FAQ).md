@@ -3,9 +3,9 @@
 
 **26 Mei 2025** kwam ik er achter dat er bij Zendure gewerkt werd aan een ZenSDK API. Dit had de voorkeur om de simpele reden dat de tussenpersoon MQTT Broker niet meer nodig was.
 
-<img width="834" height="362" alt="image" src="https://github.com/user-attachments/assets/d81b09f4-763d-4a7f-bebd-88a3c1eee0b8" />
+<img alt="image" src="https://github.com/user-attachments/assets/d81b09f4-763d-4a7f-bebd-88a3c1eee0b8" />
 
-<img width="878" height="472" alt="image" src="https://github.com/user-attachments/assets/2f1e4f82-4341-4480-97b0-db9706d3c204" />
+<img alt="image" src="https://github.com/user-attachments/assets/2f1e4f82-4341-4480-97b0-db9706d3c204" />
 
 
 **O8 Juni 2025** is alles begonnen met het posten van de eerste sturing genaamd NOM 1.0;
@@ -51,7 +51,7 @@ triggers:
 ### Rest_command entiteiten worden niet gevonden na het installeren wat nu?
 Dit is helaas zo nu en dan een bug bij het installeren van rest_commands. Een aantal keer Home Assistant opnieuw opstarten lost dit probleem op. Daarna zullen ze nooit meer verdwijnen.
 
-<img width="717" height="161" alt="image" src="https://github.com/user-attachments/assets/e4851b9b-bb4f-499b-922f-7572e2ac9479" />
+<img alt="image" src="https://github.com/user-attachments/assets/e4851b9b-bb4f-499b-922f-7572e2ac9479" />
 
 ***
 
