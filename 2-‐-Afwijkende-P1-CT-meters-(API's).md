@@ -54,10 +54,20 @@ rest:
 ```
 
 ### Ecotracker P1 API
+Zorg dat Lokale HTTP-server is ingeschakeld in de Ecotracker app.
 
 ```
 
-WIP
+rest:
+  - resource: http://<IP-ECOTRACKER-P1>/v1/json
+    scan_interval: 1
+    sensor:
+      - name: "P1 Ecotracker API"
+        value_template: "{{ value_json.power | float }}"
+        unique_id: P1_Ecotracker_API
+        unit_of_measurement: "W"
+        state_class: measurement
+        device_class: power
 
 ```
 
