@@ -105,7 +105,7 @@ rest:
 ```
 
 rest:
-  - resource: http://<IP-SHELLY_PRO_3EM-CT>/properties/report
+  - resource: http://<IP-SHELLY_PRO_3EM-CT>/rpc/EM.GetStatus?id=0
     scan_interval: 1
     sensor:
       - name: "CT Shelly Pro 3EM API"
