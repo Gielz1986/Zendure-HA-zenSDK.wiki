@@ -41,7 +41,7 @@ rest:
 ```
 
 rest:
-  - resource: http://<IP-Zendure-P1>/properties/report
+  - resource: http://<IP-ZENDURE-P1>/properties/report
     scan_interval: 1
     sensor:
       - name: "P1 Zendure API"
@@ -66,7 +66,7 @@ WIP
 ```
 
 rest:
-  - resource: http://<IP-Zendure-CT>/properties/report
+  - resource: http://<IP-ZENDURE-CT>/properties/report
     scan_interval: 1
     sensor:
       - name: "CT Zendure API"
