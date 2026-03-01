@@ -98,3 +98,21 @@ rest:
         state_class: measurement
 
 ```
+
+### Shelly Pro 3EM API
+<img width="90" height="122" alt="image" src="https://github.com/user-attachments/assets/d9831247-1d88-4a3a-b49d-dd831a2b28ed" />
+
+```
+
+rest:
+  - resource: http://<IP-SHELLY_PRO_3EM-CT>/properties/report
+    scan_interval: 1
+    sensor:
+      - name: "CT Shelly Pro 3EM API"
+        value_template: "{{ value_json.total_act_power }}"
+        unique_id: CT_Shelly_Pro_3EM_API
+        unit_of_measurement: "W"
+        device_class: power
+        state_class: measurement
+
+```
