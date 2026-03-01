@@ -58,6 +58,8 @@ rest:
 ```
 
 ### Ecotracker P1 API
+<img width="117" height="171" alt="image" src="https://github.com/user-attachments/assets/947717a0-12ac-4cc8-8c4f-292aba18103f" />
+
 Zorg dat Lokale HTTP-server is ingeschakeld in de Ecotracker app.
 
 ```
