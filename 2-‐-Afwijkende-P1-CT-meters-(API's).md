@@ -1,10 +1,10 @@
-### Homewizard P1 API
+### Homewizard P1 API V1
 Zorg dat de lokale API aangevinkt is in de Energy APP van Homewizard.
 
 ```
 
 rest:
-  - resource: http://<IP-HOMEWIZARD-P1>/api/v1/data   # IP-adres van je P1 voor V1 API
+  - resource: http://<IP-HOMEWIZARD-P1>/api/v1/data
     scan_interval: 1
     sensor:
       - name: "P1 Homewizard API v1"
@@ -16,11 +16,40 @@ rest:
 
 ```
 
+### Homewizard P1 API V2
+Hiervoor moet eerst een token aangemaakt worden; https://api-documentation.homewizard.com/docs/v2/authorization
+
+```
+rest:
+  - resource: https://<IP-HOMEWIZARD-P1>/api/measurement  
+    verify_ssl: false
+    scan_interval: 1
+    headers:
+      Authorization: Bearer <TOKEN>
+    sensor:
+      - name: "P1 Homewizard API v2"
+        value_template: "{{ value_json.power_w | float }}"
+        unique_id: P1_Homewizard_API_V2
+        unit_of_measurement: "W"
+        state_class: measurement
+        device_class: power
+
+```
+
 ### Zendure P1 API
 
 ```
 
-WIP
+rest:
+  - resource: http://<IP-Zendure-P1>/properties/report
+    scan_interval: 1
+    sensor:
+      - name: "P1 Zendure API"
+        value_template: "{{ value_json.total_power | float }}"
+        unique_id: P1_Zendure_API
+        unit_of_measurement: "W"
+        device_class: power
+        state_class: measurement
 
 ```
 
