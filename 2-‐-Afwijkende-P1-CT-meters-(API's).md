@@ -2,7 +2,7 @@
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
 
 
-⚠️ Zorg dat de lokale API aangevinkt is in de Energy APP van Homewizard.
+⚠️ Zorg dat de **lokale API** aangevinkt is in de Energy APP van Homewizard.
 
 ```
 
@@ -63,7 +63,7 @@ rest:
 ### Ecotracker P1 API
 <img width="117" height="171" alt="image" src="https://github.com/user-attachments/assets/947717a0-12ac-4cc8-8c4f-292aba18103f" />
 
-⚠️ Zorg dat Lokale HTTP-server is ingeschakeld in de Ecotracker app.
+⚠️ Zorg dat **Lokale HTTP-server** is ingeschakeld in de Ecotracker app.
 
 ```
 
