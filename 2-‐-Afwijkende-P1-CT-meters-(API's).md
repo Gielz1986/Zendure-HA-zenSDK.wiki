@@ -1,3 +1,7 @@
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/bd158b78-059a-4a5d-a86a-7d4af07740b2" />
+
+
 ### Homewizard P1 API V1
 Zorg dat de lokale API aangevinkt is in de Energy APP van Homewizard.
 
