@@ -1,8 +1,7 @@
-
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/bd158b78-059a-4a5d-a86a-7d4af07740b2" />
-
-
 ### Homewizard P1 API V1
+<img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
+
+
 Zorg dat de lokale API aangevinkt is in de Energy APP van Homewizard.
 
 ```
@@ -21,6 +20,8 @@ rest:
 ```
 
 ### Homewizard P1 API V2
+<img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/2e737f7a-8e27-47e5-bda0-ecb56aaf1c55" />
+
 Hiervoor moet eerst een token aangemaakt worden; https://api-documentation.homewizard.com/docs/v2/authorization
 
 ```
@@ -41,6 +42,8 @@ rest:
 ```
 
 ### Zendure P1 API
+<img width="156" height="170" alt="image" src="https://github.com/user-attachments/assets/8535dff6-60c9-42e2-bbe5-dc6c3bef6a07" />
+
 
 ```
 
@@ -78,6 +81,8 @@ rest:
 ```
 
 ### Zendure CT API
+<img width="104" height="159" alt="image" src="https://github.com/user-attachments/assets/5aef4d5f-da7c-4261-965d-2851b58920f4" />
+
 
 ```
 
