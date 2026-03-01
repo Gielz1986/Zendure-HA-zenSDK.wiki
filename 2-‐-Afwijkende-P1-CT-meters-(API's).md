@@ -15,3 +15,27 @@ rest:
         device_class: power
 
 ```
+
+### Zendure P1 API
+
+```
+
+WIP
+
+```
+
+### Ecotracker P1 API
+
+```
+
+WIP
+
+```
+
+### Zendure CT API
+
+```
+
+WIP
+
+```
