@@ -65,6 +65,15 @@ WIP
 
 ```
 
-WIP
+rest:
+  - resource: http://<IP-Zendure-CT>/properties/report
+    scan_interval: 1
+    sensor:
+      - name: "CT Zendure API"
+        value_template: "{{ value_json.total_power | float }}"
+        unique_id: CT_Zendure_API
+        unit_of_measurement: "W"
+        device_class: power
+        state_class: measurement
 
 ```
