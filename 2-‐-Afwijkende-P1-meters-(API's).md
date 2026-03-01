@@ -1,3 +1,6 @@
+### Homewizard P1 API
+Zorg dat de lokale API aangevinkt is in de Energy APP van Homewizard.
+
 ```
 
 rest:
