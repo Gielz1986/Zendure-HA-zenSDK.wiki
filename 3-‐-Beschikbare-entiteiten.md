@@ -36,7 +36,7 @@
 | Dynamisch Goedkoopste X Periode Morgen  | 0-96 |
 | Dynamisch Duurste X Periode Morgen      | 0-96 |
 
-<img width="1254" height="1098" alt="image" src="https://github.com/user-attachments/assets/231f015a-14f5-4646-a402-913276678f68" />
+<img alt="image" src="https://github.com/user-attachments/assets/231f015a-14f5-4646-a402-913276678f68" />
 
 
 | **Tabblad 2** | **Informatie**| 
@@ -63,7 +63,7 @@
 | Efficiëntie Export                      | 0-100% |
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
-<img width="1254" height="997" alt="image" src="https://github.com/user-attachments/assets/c007f2bd-4b58-465d-80ad-1dba8e6b2194" />
+<img alt="image" src="https://github.com/user-attachments/assets/c007f2bd-4b58-465d-80ad-1dba8e6b2194" />
 
 
 | **Tabblad 3 | **Informatie**| 
