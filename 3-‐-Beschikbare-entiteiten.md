@@ -110,11 +110,9 @@
 | **Logboek (afgelopen 4 uur)** | **Informatie**|  
 | Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
 
+### Niet op dashboard aanwezig
 
-
-<br>
-
-| **Niet op dashboard aanwezig** | **Informatie**| 
+| **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | Dynamisch Recent Geladen                | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
 | Dynamisch Ontladen Loopt                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
