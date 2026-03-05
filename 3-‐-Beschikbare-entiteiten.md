@@ -1,8 +1,8 @@
 
+### Tabblad 1
 <img alt="image" src="https://github.com/user-attachments/assets/04f65d4a-5e93-47f2-b740-5c2ddca9bbf5" />
 
-
-| **Tabblad 1** | **Informatie** | 
+| **Entiteiten** | **Informatie** | 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | Zie **Modus uitleg bij ✅ Batterij mag aan de slag** |
 | Handmatig Vermogen                      | Gebruikt in modus **Handmatig** |
@@ -36,10 +36,11 @@
 | Dynamisch Goedkoopste X Periode Morgen  | 0-96 |
 | Dynamisch Duurste X Periode Morgen      | 0-96 |
 
+### Tabblad 2
 <img alt="image" src="https://github.com/user-attachments/assets/231f015a-14f5-4646-a402-913276678f68" />
 
 
-| **Tabblad 2** | **Informatie**| 
+| **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | Aantal Batterijen                       | 1-6 |
 | Totale Capaciteit                  | 1,92 - 17,28 kWh |
@@ -63,10 +64,11 @@
 | Efficiëntie Export                      | 0-100% |
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
+### Tabblad 3
 <img alt="image" src="https://github.com/user-attachments/assets/c007f2bd-4b58-465d-80ad-1dba8e6b2194" />
 
 
-| **Tabblad 3 | **Informatie**| 
+| **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | Configuratie (Opladen)** | **Informatie**|  
 | Zendure 2400 AC IP-adres                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
@@ -81,7 +83,7 @@
 | Max. Ontlaadvermogen                    | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag ontladen. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
 | Ontladen starten bij                    | 100-500 watt – hier geef je aan wanneer de batterij exact begint met ontladen. Daarna balanceert de batterij naar 0 + de extra ontlaadmarge |
 | Ontlaadmarge                            | 0-250 watt – Geef hier aan hoeveel je extra wilt meenemen tijdens ontladen. Als je wat meer wilt ontladen dan noodzakelijk is |
-| Configuratie (Optioneel)** | **Informatie**|  
+| **Configuratie (Optioneel)** | **Informatie**|  
 | Afwijkende P1 Sensor                    | bijvoorbeeld `sensor.eigen_P1` – je eigen afwijkende P1 sensor toevoegen waarbij +watt afname is en -watt teruglevering (vul je hier je eigen sensor in dan is deze altijd leidend). [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/2-%E2%80%90-Afwijkende-P1-CT-meters-(API's)) voor afwijkende P1/CT API's. |
 | Batterij Volgorde | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
 | Configuratie (Dynamisch** | **Informatie**|  
