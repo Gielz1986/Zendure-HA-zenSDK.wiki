@@ -3,14 +3,17 @@
 <img alt="image" src="https://github.com/user-attachments/assets/04f65d4a-5e93-47f2-b740-5c2ddca9bbf5" />
 
 | **Entiteiten** | **Informatie** | 
-| --------------------------------------- | ---------------------------------------------------------------------- |  
+| --------------------------------------- | ---------------------------------------------------------------------- |
+| **Batterij** | **Informatie** |   
 | Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | Zie **Modus uitleg bij ✅ Batterij mag aan de slag** |
 | Handmatig Vermogen                      | Gebruikt in modus **Handmatig** |
 | Vermogen Aansturing                     | -2400-2400 watt (vermogen import en vermogen export) |
 | Laadpercentage                          | 5-100% |
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| **Nul import** | **Informatie** | 
 | P1 Nul Import Actief                    | Geeft aan dat er op dit moment geen import nodig is |
 | P1 Nul Import Duur (Vandaag)            | Hoeveel nul import uren heb je vandaag bereikt |
+| **Aansturing** | **Informatie** | 
 | P1 Aansturing Vermogen                  | Homewizard P1 of afwijkende P1 sensor |
 | SOC-limiet Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
 | Indicatie Beschikbare Energie           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
@@ -18,10 +21,11 @@
 | Modus                                   | Opladen, Ontladen of Standby |
 | Ingesteld Ontlaadvermogen               | 0-2400 watt |
 | Ingesteld Oplaadvermogen                | 0-2400 watt |
+| **Import/Export** | **Informatie** | 
 | RTE Totaal                              | 0-100% (⚠️ extern meten via HomeWizard kWh Meter is aan te raden) |
 | Energie Import                          | KWH |
 | Energie Export                          | KWH |
-| **Tabblad 1 - Dynamisch** | **Informatie**|  
+| **Dynamisch Vandaag & Morgen** | **Informatie**|  
 | Dynamisch Nordpool                      | Nordpool prijzen in 15min en 1uur |
 | Dynamisch Handmatige Periode            | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
 | Dynamisch Handmatige Periode Morgen     | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
@@ -42,6 +46,7 @@
 
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
+| **Globaal** | **Informatie** | 
 | Aantal Batterijen                       | 1-6 |
 | Totale Capaciteit                  | 1,92 - 17,28 kWh |
 | Signaalsterkte                          | Uitstekend, Goed, Zwak of Slecht |
@@ -53,13 +58,18 @@
 | Batterijspanning                        | Voltage |
 | Minimale Laadpercentage                 | 5-100% |
 | Maximale Laadpercentage                 | 5-100% |
+| **Omvormer Temperatuur** | **Informatie** | 
 | Omvormer Temperatuur                    | 0-100 °C |
+| **Relais Schakelingen** | **Informatie** | 
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| **Per Batterij** | **Informatie** | 
 | Batterij 1-6 Temperatuur                | 0-100 °C |
 | Batterij 1-6 Laadpercentage             | 5-100% |
+| **Efficiëntie Import (Indicatief)** | **Informatie** | 
 | Vermogen Import (DC)                    | 0-2400 watt |
 | Efficiëntie Import                      | 0-100% |
 | Efficiëntie Import (24u gemiddelde)     | 0-100% |
+| **Efficiëntie Export (Indicatief)** | **Informatie** | 
 | Vermogen Export (DC)                    | 0-2400 watt |
 | Efficiëntie Export                      | 0-100% |
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
@@ -70,23 +80,23 @@
 
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| Configuratie (Opladen)** | **Informatie**|  
+| **Configuratie (Basis)** | **Informatie**|  
 | Zendure 2400 AC IP-adres                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
 | Homewizard P1 IP-adres                  | bijvoorbeeld **192.168.0.192** – In de Homewizard app (lokale API aanzetten) |
 | Standby Vertraging                      | 5-30 minuten – Geef hier aan hoe snel de omvormer 100% in standby gaat bij 0 activiteit. Dit voorkomt sluipverbruik van +/- 19 watt |
 | Advies Instellingen Overnemen           | Zodra de batterij draait kun je met deze knop het instellingsadvies overnemen. |
-| Configuratie (Opladen)** | **Informatie**|  
+| **Configuratie (Opladen)** | **Informatie**|  
 | Max. Oplaadvermogen                     | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag laden. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
 | Opladen starten bij                     | -100--1000 watt – hier geef je aan wanneer de batterij exact begint met opladen. Daarna balanceert de batterij naar 0 - de extra oplaadmarge |
 | Oplaadmarge                             | 0-250 watt – Geef hier aan hoeveel minder je wilt meenemen tijdens opladen. Als je wat minder wilt opladen, in de zomer met voldoende opwek zou je dit zelfs op 200 kunnen zetten om import overdag 100% te voorkomen. (Zendure zelf hanteert hier 50 watt in HEMS) |
-| Configuratie (Ontladen)** | **Informatie**|  
+| **Configuratie (Ontladen)** | **Informatie**|  
 | Max. Ontlaadvermogen                    | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag ontladen. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
 | Ontladen starten bij                    | 100-500 watt – hier geef je aan wanneer de batterij exact begint met ontladen. Daarna balanceert de batterij naar 0 + de extra ontlaadmarge |
 | Ontlaadmarge                            | 0-250 watt – Geef hier aan hoeveel je extra wilt meenemen tijdens ontladen. Als je wat meer wilt ontladen dan noodzakelijk is |
 | **Configuratie (Optioneel)** | **Informatie**|  
 | Afwijkende P1 Sensor                    | bijvoorbeeld `sensor.eigen_P1` – je eigen afwijkende P1 sensor toevoegen waarbij +watt afname is en -watt teruglevering (vul je hier je eigen sensor in dan is deze altijd leidend). [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/2-%E2%80%90-Afwijkende-P1-CT-meters-(API's)) voor afwijkende P1/CT API's. |
 | Batterij Volgorde | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
-| Configuratie (Dynamisch** | **Informatie**|  
+| **Configuratie (Dynamisch)** | **Informatie**|  
 | Dynamisch Nordpool Sensor               | bijvoorbeeld `sensor.nordpool_kwh_nl_eur_3_09_0` |
 | Dynamisch Minimale Spread               | Gebruikt in modus **Dynamisch NOM**, **Dynamisch NOM (Duur)** en **Dynamisch Handelen**. Boven minimale spread laden |
 | Dynamisch 15 Minuten                    | Prijzen in 15 minuten ipv 1 uur prijzen |
@@ -97,6 +107,10 @@
 | Configuratie Versie                     | Toont de versie van de entiteiten configuratie | 
 | GitHub Zendure-HA-zenSDK (Gielz1986) | Laatste release op GitHub  |  
 | Releasecheck | Up-to-date, Nieuwe release op GitHub of Pre-release actief  |
+| **Logboek (afgelopen 4 uur)** | **Informatie**|  
+| Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
+
+
 
 <br>
 
