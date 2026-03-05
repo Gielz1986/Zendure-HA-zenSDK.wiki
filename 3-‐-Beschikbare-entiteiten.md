@@ -1,5 +1,5 @@
 
-<img width="1257" height="901" alt="image" src="https://github.com/user-attachments/assets/04f65d4a-5e93-47f2-b740-5c2ddca9bbf5" />
+<img alt="image" src="https://github.com/user-attachments/assets/04f65d4a-5e93-47f2-b740-5c2ddca9bbf5" />
 
 
 | **Tabblad 1** | **Informatie** | 
