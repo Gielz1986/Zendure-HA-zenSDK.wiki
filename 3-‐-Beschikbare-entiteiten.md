@@ -1,6 +1,6 @@
 
 ### Tabblad 1
-<img alt="image" src="https://github.com/user-attachments/assets/04f65d4a-5e93-47f2-b740-5c2ddca9bbf5" />
+<img alt="image" src="https://github.com/user-attachments/assets/81f9d238-de12-4044-ba46-26937be0533d" />
 
 | **Entiteiten** | **Informatie** | 
 | --------------------------------------- | ---------------------------------------------------------------------- |
@@ -21,7 +21,7 @@
 | Modus                                   | Opladen, Ontladen of Standby |
 | Ingesteld Ontlaadvermogen               | 0-2400 watt |
 | Ingesteld Oplaadvermogen                | 0-2400 watt |
-| **Import/Export** | **Informatie** | 
+| **Import / Export** | **Informatie** | 
 | RTE Totaal                              | 0-100% (⚠️ extern meten via HomeWizard kWh Meter is aan te raden) |
 | Energie Import                          | KWH |
 | Energie Export                          | KWH |
@@ -75,7 +75,7 @@
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
 ### Tabblad 3
-<img alt="image" src="https://github.com/user-attachments/assets/c007f2bd-4b58-465d-80ad-1dba8e6b2194" />
+<img alt="image" src="https://github.com/user-attachments/assets/06249bf4-17a0-4d62-a011-b58619027cf9" />
 
 
 | **Entiteiten** | **Informatie**| 
