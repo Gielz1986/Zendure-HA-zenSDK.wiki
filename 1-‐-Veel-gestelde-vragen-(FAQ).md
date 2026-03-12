@@ -58,7 +58,7 @@ Dit is helaas zo nu en dan een bug bij het installeren van rest_commands. Een aa
 ### Kan ik nu mijn 2400 AC blokkeren van het internet.
 Ja zeker het draait 100% lokaal en jij bent de baas.
 
-![alt](https://github.com/Gielz1986/Zendure-HA-zenSDK/blob/main/Images/offline.png)
+<img alt="image" src="https://github.com/user-attachments/assets/bd516de1-8773-4e13-be7c-f8915526db4a" />
 
 ***
 
