@@ -61,7 +61,7 @@
 | Calibrating | Yes during calibration, otherwise No |
 | Inverter Max. Charge Power | 0–2400 watt |
 | Inverter Max. Discharge Power | 0–2400 watt |
-| Storage Mode | Store in RAM or Store in Flash |
+| Storage Mode | RAM Memory or Flash Memory |
 | Battery Voltage | Voltage |
 | Minimum Electricity Level | 5–100% |
 | Maximum Electricity Level | 5–100% |
