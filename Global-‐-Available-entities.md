@@ -5,24 +5,24 @@
 | **Entities** | **Information**|  
 | --------------------------------------- | ---------------------------------------------------------------------- |
 | **Battery** | **Information** |   
-| Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | Zie **Modus uitleg bij ✅ Batterij mag aan de slag** |
-| Handmatig Vermogen                      | Gebruikt in modus **Handmatig** |
-| Vermogen Aansturing                     | -2400-2400 watt (vermogen import en vermogen export) |
-| Laadpercentage                          | 5-100% |
-| Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| Operation Mode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | Zie **Modus uitleg bij ✅ Batterij mag aan de slag** |
+| Manual Power                      | Gebruikt in modus **Handmatig** |
+| Power                     | -2400-2400 watt (vermogen import en vermogen export) |
+| Total Electricity Level                          | 5-100% |
+| Relay Switches Today    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
 | **PV** | **Information** | 
-| PV Doorvoer                  | PV Offline, Batterij of naar Huis |
-| PV Naar Batterij                      | Hoeveel watt opwek via offgrid/mppt direct naar de batterij |
-| PV Naar Huis           | Hoeveel watt opwek via offgrid/mppt direct naar huis |
-| PV Import Dagelijks           | Hoeveel KWH vandaag opgewekt met de aangesloten PV via offgrid/mppt |
-| **Aansturing** | **Informatie** | 
-| P1 Aansturing Vermogen                  | Homewizard P1 of afwijkende P1 sensor |
-| SOC-limiet Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
-| Indicatie Beschikbare Energie           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
-| Resterende Ontlaad Tijd                 | uur - minuten (⚠️ Foutief door bug in API) |
-| Modus                                   | Opladen, Ontladen of Standby |
-| Ingesteld Ontlaadvermogen               | 0-2400 watt |
-| Ingesteld Oplaadvermogen                | 0-2400 watt |
+| PV Passthrough                | PV Offline, Batterij of naar Huis |
+| PV To Battery                      | Hoeveel watt opwek via offgrid/mppt direct naar de batterij |
+| PV To Home           | Hoeveel watt opwek via offgrid/mppt direct naar huis |
+| PV Import Daily          | Hoeveel KWH vandaag opgewekt met de aangesloten PV via offgrid/mppt |
+| **Control** | **Informatie** | 
+| Home Energy Meter Power                  | Homewizard P1 of afwijkende P1 sensor |
+| SOC-limit Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
+| Available Energy           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
+| Remaining Discharge Time                 | uur - minuten (⚠️ Foutief door bug in API) |
+| Charging Mode                                   | Opladen, Ontladen of Standby |
+| Discharge Power               | 0-2400 watt |
+| Charge Power                | 0-2400 watt |
 | **Nul import** | **Informatie** | 
 | P1 Nul Import Actief                    | Geeft aan dat er op dit moment geen import nodig is |
 | P1 Nul Import Duur (Vandaag)            | Hoeveel nul import uren heb je vandaag bereikt |
