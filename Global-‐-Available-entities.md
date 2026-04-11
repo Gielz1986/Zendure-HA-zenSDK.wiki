@@ -1,5 +1,5 @@
 
-### Tabblad 1
+### Tab 1
 <img alt="image" src="https://github.com/user-attachments/assets/1acf97a7-16fc-49ea-ac2a-e2ad604b7c2b" />
 
 | **Entiteiten** | **Informatie** | 
@@ -45,7 +45,7 @@
 | Dynamisch Goedkoopste X Periode Morgen  | 0-96 |
 | Dynamisch Duurste X Periode Morgen      | 0-96 |
 
-### Tabblad 2
+### Tab 2
 <img alt="image" src="https://github.com/user-attachments/assets/1b3a5e3e-e8f5-433d-9616-d516a57bc57b" />
 
 
@@ -80,12 +80,12 @@
 | Efficiëntie Export                      | 0-100% |
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
-### Tabblad 3
+### Tab 3
 <img alt="image" src="https://github.com/user-attachments/assets/4caafbe5-5f6a-42f9-bb61-224dccf45cd4" />
 
 
 
-### Tabblad 4
+### Tab 4
 <img alt="image" src="https://github.com/user-attachments/assets/94b63922-a68d-41e2-a765-a48ae00ae689" />
 
 
