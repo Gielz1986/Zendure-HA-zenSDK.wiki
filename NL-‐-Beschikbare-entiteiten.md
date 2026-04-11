@@ -69,8 +69,8 @@
 | **Relais Schakelingen** | **Informatie** | 
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
 | **Kalibraties** | **Informatie** | 
-| Laatste Kalibratie   |  |
-| Laatste Kalibratie Dagen   |  |
+| Laatste Kalibratie   | Laatste keer dat de batterij tot 100% is geladen. Op dat moment vind kalibratie plaats. |
+| Laatste Kalibratie Dagen   | Laatste keer gekalibreerd in dagen. Voor gebruik in eigen automatiseringen. |
 | **Omvormer Temperatuur** | **Informatie** | 
 | Omvormer Temperatuur                    | 0-100 °C |
 | **Per Batterij** | **Informatie** | 
