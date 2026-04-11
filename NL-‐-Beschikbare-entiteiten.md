@@ -64,10 +64,13 @@
 | Batterijspanning                        | Voltage |
 | Minimale Laadpercentage                 | 5-100% |
 | Maximale Laadpercentage                 | 5-100% |
-| **Omvormer Temperatuur** | **Informatie** | 
-| Omvormer Temperatuur                    | 0-100 °C |
 | **Relais Schakelingen** | **Informatie** | 
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| **Kalibraties** | **Informatie** | 
+| Laatste Kalibratie   |  |
+| Laatste Kalibratie Dagen   |  |
+| **Omvormer Temperatuur** | **Informatie** | 
+| Omvormer Temperatuur                    | 0-100 °C |
 | **Per Batterij** | **Informatie** | 
 | Batterij 1-6 Temperatuur                | 0-100 °C |
 | Batterij 1-6 Laadpercentage             | 5-100% |
