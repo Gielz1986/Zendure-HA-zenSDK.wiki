@@ -10,9 +10,11 @@
 | Vermogen Aansturing                     | -2400-2400 watt (vermogen import en vermogen export) |
 | Laadpercentage                          | 5-100% |
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
-| **Nul import** | **Informatie** | 
-| P1 Nul Import Actief                    | Geeft aan dat er op dit moment geen import nodig is |
-| P1 Nul Import Duur (Vandaag)            | Hoeveel nul import uren heb je vandaag bereikt |
+| **PV** | **Informatie** | 
+| PV Doorvoer                  | PV Offline, Batterij of naar Huis |
+| PV Naar Batterij                      | Hoeveel watt opwek via offgrid/mppt direct naar de batterij |
+| PV Naar Huis           | Hoeveel watt opwek via offgrid/mppt direct naar huis |
+| PV Import Dagelijks           | Hoeveel KWH vandaag opgewekt met de aangesloten PV via offgrid/mppt |
 | **Aansturing** | **Informatie** | 
 | P1 Aansturing Vermogen                  | Homewizard P1 of afwijkende P1 sensor |
 | SOC-limiet Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
@@ -21,6 +23,9 @@
 | Modus                                   | Opladen, Ontladen of Standby |
 | Ingesteld Ontlaadvermogen               | 0-2400 watt |
 | Ingesteld Oplaadvermogen                | 0-2400 watt |
+| **Nul import** | **Informatie** | 
+| P1 Nul Import Actief                    | Geeft aan dat er op dit moment geen import nodig is |
+| P1 Nul Import Duur (Vandaag)            | Hoeveel nul import uren heb je vandaag bereikt |
 | **Import / Export** | **Informatie** | 
 | RTE Totaal                              | 0-100% (⚠️ extern meten via HomeWizard kWh Meter is aan te raden) |
 | Energie Import                          | KWH |
@@ -51,7 +56,8 @@
 | Totale Capaciteit                  | 1,92 - 17,28 kWh |
 | Signaalsterkte                          | Uitstekend, Goed, Zwak of Slecht |
 | Error                                   | Geen meldingen of Zie Zendure APP |
-| SOC Status                              | Goed of Kalibreren |
+| Offgrid Modus                             | Uitgeschakeld, Eco of Normaal |
+| Kalibreren                             | Ja tijdens kalibreren en anders Nee |
 | Omvormer Max. Oplaadvermogen            | 0-2400 watt |
 | Omvormer Max. Ontlaadvermogen           | 0-2400 watt |
 | Opslagmodus                             | Opslaan in RAM of Opslaan in Flash |
@@ -102,6 +108,7 @@
 | Dynamisch 15 Minuten                    | Prijzen in 15 minuten ipv 1 uur prijzen |
 | **Configuratie (Dashboard)** | **Informatie**|  
 | Help Tonen Op Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
+| PV Tonen op Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
 | Dynamisch Tonen op Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
 | **Versiebeheer** | **Informatie**|  
 | Configuratie Versie                     | Toont de versie van de entiteiten configuratie | 
