@@ -67,17 +67,17 @@
 | Relay Switches Today    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
 | **Inverter Temperature** | **Information** | 
 | Inverter Temperature                   | 0-100 °C |
-| **Per Batterij** | **Information** | 
-| Batterij 1-6 Temperatuur                | 0-100 °C |
-| Batterij 1-6 Laadpercentage             | 5-100% |
-| **Efficiëntie Import (Indicatief)** | **Informatie** | 
-| Vermogen Import (DC)                    | 0-2400 watt |
-| Efficiëntie Import                      | 0-100% |
-| Efficiëntie Import (24u gemiddelde)     | 0-100% |
-| **Efficiëntie Export (Indicatief)** | **Informatie** | 
-| Vermogen Export (DC)                    | 0-2400 watt |
-| Efficiëntie Export                      | 0-100% |
-| Efficiëntie Export (24u gemiddelde)     | 0-100% |
+| **Batteries** | **Information** | 
+| Battery 1-6 Temperature                | 0-100 °C |
+| Battery 1-6 Electricity Level             | 5-100% |
+| **Import Efficiency (Indication)** | **Information** | 
+| Power Import DC                    | 0-2400 watt |
+| Import Efficiency                      | 0-100% |
+| Import Efficiency 24h     | 0-100% |
+| **Export Efficiency (Indication)** | **Information** | 
+| Power Export DC                    | 0-2400 watt |
+| Export Efficiency                      | 0-100% |
+| Export Efficiency 24h     | 0-100% |
 
 ### Tab 3
 <img alt="image" src="https://github.com/user-attachments/assets/4caafbe5-5f6a-42f9-bb61-224dccf45cd4" />
