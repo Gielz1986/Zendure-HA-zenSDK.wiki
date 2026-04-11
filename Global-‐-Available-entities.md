@@ -51,7 +51,7 @@
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | **Global** | **Information** | 
-| Total Batteries                      | 1-6 |
+| Total Batteries &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                     | 1-6 |
 | Total Capacity                  | 1,92 - 17,28 kWh |
 | WIFI Signal Strength                         | Uitstekend, Goed, Zwak of Slecht |
 | Error                                   | Geen meldingen of Zie Zendure APP |
@@ -94,7 +94,7 @@
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | **Configuration (Basic)** | **Information**|  
-| Zendure IP-address               | **e.g. 192.168.0.172** – Found in the Zendure app under device informatio |
+| Zendure IP-address &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             | **e.g. 192.168.0.172** – Found in the Zendure app under device informatio |
 | Homewizard P1 IP-address                 | **e.g. 192.168.0.192** – Enable local API in the Homewizard app |
 | Standby Delay                    |  **(Recommended: 15 minutes) 5–30 minutes** – Defines how quickly the inverter goes into full standby at 0 activity. Prevents ~19W idle consumption |
 | Set Default Settings           | Once the battery is running, you can use this to apply the recommended settings below |
@@ -128,7 +128,7 @@
 
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| Dynamic Recently Charged               | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
+| Dynamic Recently Charged &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
 | Dynamic Discharging Running                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
 | Dynamic Charging Running                   | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
 | Serienumber                             | Serienummer van de omvormer |
