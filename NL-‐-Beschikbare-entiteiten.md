@@ -5,7 +5,7 @@
 | **Entiteiten** | **Informatie** | 
 | --------------------------------------- | ---------------------------------------------------------------------- |
 | **Batterij** | **Informatie** |   
-| Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | Zie **Modus uitleg bij ✅ Batterij mag aan de slag** |
+| Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/NL-%E2%80%90-Modussen) voor uitleg over de verschillende modussen. |
 | Handmatig Vermogen                      | Gebruikt in modus **Handmatig** |
 | Vermogen Aansturing                     | -2400-2400 watt (vermogen import en vermogen export) |
 | Laadpercentage                          | 5-100% |
@@ -52,7 +52,7 @@
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | **Globaal** | **Informatie** | 
-| Aantal Batterijen                       | 1-6 |
+| Aantal Batterijen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                      | 1-6 |
 | Totale Capaciteit                  | 1,92 - 17,28 kWh |
 | Signaalsterkte                          | Uitstekend, Goed, Zwak of Slecht |
 | Error                                   | Geen meldingen of Zie Zendure APP |
@@ -95,7 +95,7 @@
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
 | **Configuratie (Basis)** | **Informatie**|  
-| Zendure 2400 AC IP-adres                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
+| Zendure 2400 AC IP-adres &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
 | Homewizard P1 IP-adres                  | bijvoorbeeld **192.168.0.192** – In de Homewizard app (lokale API aanzetten) |
 | Standby Vertraging                      | 5-30 minuten – Geef hier aan hoe snel de omvormer 100% in standby gaat bij 0 activiteit. Dit voorkomt sluipverbruik van +/- 19 watt |
 | Advies Instellingen Overnemen           | Zodra de batterij draait kun je met deze knop het instellingsadvies overnemen. |
@@ -129,7 +129,7 @@
 
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| Dynamisch Recent Geladen                | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
+| Dynamisch Recent Geladen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;              | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
 | Dynamisch Ontladen Loopt                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
 | Dynamisch Laden Loopt                   | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
 | Serienummer                             | Serienummer van de omvormer |
