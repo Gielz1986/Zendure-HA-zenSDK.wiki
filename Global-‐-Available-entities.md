@@ -11,7 +11,7 @@
 | Total Electricity Level | 5–100% |
 | Relay Switches Today | Only switches are counted when power is applied to the relays. Wear is lower than usual because Zendure ramps up power gradually. 50–100 times per day is common for a relay with direct 100% power. |
 | **PV** | **Information** |
-| PV Passthrough | PV Offline, Battery or to Home |
+| PV Passthrough | PV Offline, Battery or Home |
 | PV To Battery | How many watts generated via offgrid/mppt directly to the battery |
 | PV To Home | How many watts generated via offgrid/mppt directly to the home |
 | PV Import Daily | How many kWh generated today with the connected PV via offgrid/mppt |
