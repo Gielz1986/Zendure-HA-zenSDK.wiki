@@ -18,32 +18,31 @@
 | **Control** | **Informatie** | 
 | Home Energy Meter Power                  | Homewizard P1 of afwijkende P1 sensor |
 | SOC-limit Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
-| Available Energy           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
-| Remaining Discharge Time                 | uur - minuten (⚠️ Foutief door bug in API) |
+| Indication Available Energy           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
+| Indication Remaining Discharge Time                 | uur - minuten (⚠️ Foutief door bug in API) |
 | Charging Mode                                   | Opladen, Ontladen of Standby |
-| Discharge Power               | 0-2400 watt |
-| Charge Power                | 0-2400 watt |
-| **Nul import** | **Informatie** | 
-| P1 Nul Import Actief                    | Geeft aan dat er op dit moment geen import nodig is |
-| P1 Nul Import Duur (Vandaag)            | Hoeveel nul import uren heb je vandaag bereikt |
+| Set Discharge Power               | 0-2400 watt |
+| Set Charge Power               | 0-2400 watt |
+| **Zero import** | **Information** | 
+| Home Energy Zero Import Duration Today            | Hoeveel nul import uren heb je vandaag bereikt |
 | **Import / Export** | **Information** | 
-| RTE Totaal                              | 0-100% (⚠️ extern meten via HomeWizard kWh Meter is aan te raden) |
+| RTE Total                              | 0-100% (⚠️ extern meten via HomeWizard kWh Meter is aan te raden) |
 | Energie Import                          | KWH |
 | Energie Export                          | KWH |
-| **Dynamisch Vandaag & Morgen** | **Information**|  
-| Dynamisch Nordpool                      | Nordpool prijzen in 15min en 1uur |
-| Dynamisch Handmatige Periode            | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
-| Dynamisch Handmatige Periode Morgen     | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
-| Dynamisch Spread Indicatie              | Berekening spread |
-| Dynamisch Spread Indicatie NOM          | Berekening spread NOM, duurste na eerste laadactie |
-| Dynamisch Spread Indicatie Morgen       | Berekening spread |
-| Dynamisch Spread Indicatie NOM Morgen   | Berekening spread NOM, duurste na eerste laadactie |
-| Dynamisch Goedkoopste Periode           | Ja of Nee |
-| Dynamisch Duurste Periode               | Ja of Nee |
-| Dynamisch Goedkoopste X Periode         | 0-96 |
-| Dynamisch Duurste X Periode             | 0-96 |
-| Dynamisch Goedkoopste X Periode Morgen  | 0-96 |
-| Dynamisch Duurste X Periode Morgen      | 0-96 |
+| **Dynamic Today & Tomorrow** | **Information**|  
+| Dynamic Nordpool                      | Nordpool prijzen in 15min en 1uur |
+| Dynamic Manual Period            | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
+| Dynamic Manual Period Tomorrow     | bijvoorbeeld **G11:00;D12:00;G15:00** of **G11:00-13:00** |
+| Dynamic Spread Indication              | Berekening spread |
+| Dynamic Spread Indication DSC          | Berekening spread NOM, duurste na eerste laadactie |
+| Dynamic Spread Indication Tomorrow       | Berekening spread |
+| Dynamic Spread Indication DSC Tomorrow   | Berekening spread NOM, duurste na eerste laadactie |
+| Dynamic Lowest Price Period           | Ja of Nee |
+| Dynamic Highest Price Period               | Ja of Nee |
+| Dynamic Lowest Price X Period       | 0-96 |
+| Dynamic Highest Price X Period             | 0-96 |
+| Dynamic Lowest Price X Period Tomorrow  | 0-96 |
+| Dynamic Highest Price X Period Tomorrow      | 0-96 |
 
 ### Tab 2
 <img alt="image" src="https://github.com/user-attachments/assets/1b3a5e3e-e8f5-433d-9616-d516a57bc57b" />
