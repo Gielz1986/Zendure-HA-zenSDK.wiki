@@ -65,6 +65,9 @@
 | Maximum Electricity Level                | 5-100% |
 | **Relay Switches** | **Information** | 
 | Relay Switches Today    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| **Calibrations** | **Information** | 
+| Last Calibration   |  |
+| Last Calibration Days   |  |
 | **Inverter Temperature** | **Information** | 
 | Inverter Temperature                   | 0-100 °C |
 | **Batteries** | **Information** | 
