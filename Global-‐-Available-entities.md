@@ -105,18 +105,18 @@
 | **Configuration (Discharging)** | **Information**|  
 | Maximum Discharge Power                    | **800–2400W** – Maximum discharge power (up to 4800W with multiple inverters via Node-RED) |
 | Start Discharging At                   | **(Recommended: 100W) 100–500W** – Defines when discharging starts |
-| Discharge Buffer                            | 0-250 watt – Geef hier aan hoeveel je extra wilt meenemen tijdens ontladen. Als je wat meer wilt ontladen dan noodzakelijk is |
+| Discharge Buffer                            | **(Recommended: 5W) 0–250W** – Extra margin for discharging |
 | **Configuration (Optional)** | **Information**|  
-| Home Energy Meter Sensor                    | bijvoorbeeld `sensor.eigen_P1` – je eigen afwijkende P1 sensor toevoegen waarbij +watt afname is en -watt teruglevering (vul je hier je eigen sensor in dan is deze altijd leidend). [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/2-%E2%80%90-Afwijkende-P1-CT-meters-(API's)) voor afwijkende P1/CT API's. |
-| Battery Order | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
+| Home Energy Meter Sensor                    | **e.g. sensor.custom_energy** – Add your own home energy sensor (+watt import / -watt export). This will take priority. [Go to WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/Global-and-NL-%E2%80%90-P1-CT-meters-(API's))) for P1/CT API's. |
+| Battery Order | **e.g. 1;5;3;4;2** – Manually define battery order based on serial numbers and physical stacking | 
 | **Configuration (Dynamic)** | **Information**|  
-| Dynamic Nordpool Sensor               | bijvoorbeeld `sensor.nordpool_kwh_nl_eur_3_09_0` |
-| Dynamic Minimal Spread               | Gebruikt in modus **Dynamisch NOM**, **Dynamisch NOM (Duur)** en **Dynamisch Handelen**. Boven minimale spread laden |
-| Dynamic 15 Minutes Interval                    | Prijzen in 15 minuten ipv 1 uur prijzen |
+| Dynamic Nordpool Sensor               | **e.g. sensor.nordpool_kwh_nl_eur_3_09_0** – Your Nordpool (HACS) sensor |
+| Dynamic Minimal Spread               | **e.g. 25%** – Minimum price spread before dynamic charging/discharging activates |
+| Dynamic 15 Minutes Interval                    | Enable this if you want to use 15-minute intervals |
 | **Configuration (Dashboard)** | **Information**|  
-| Show Help On Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
-| Show PV On Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
-| Show Dynamic On Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
+| Show Help On Dashboard | Enable to show help text on the dashboard |  
+| Show PV On Dashboard | Enable to show connected (offgrid/mppt) PV on the dashboard |
+| Show Dynamic On Dashboard | Enable to show dynamic control on the dashboard |  
 | **Version** | **Information**|  
 | Configuration Version                     | Toont de versie van de entiteiten configuratie | 
 | GitHub Zendure Gielz1986 | Laatste release op GitHub  |  
