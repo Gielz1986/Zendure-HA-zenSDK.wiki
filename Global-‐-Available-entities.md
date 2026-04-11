@@ -115,26 +115,26 @@
 | Dynamic 15 Minutes Interval                    | Prijzen in 15 minuten ipv 1 uur prijzen |
 | **Configuration (Dashboard)** | **Information**|  
 | Show Help On Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
-| PV Tonen op Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
-| Dynamisch Tonen op Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
-| **Version** | **Informatie**|  
-| Version                     | Toont de versie van de entiteiten configuratie | 
-| GitHub Zendure-HA-zenSDK (Gielz1986) | Laatste release op GitHub  |  
+| Show PV On Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
+| Show Dynamic On Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
+| **Version** | **Information**|  
+| Configuration Version                     | Toont de versie van de entiteiten configuratie | 
+| GitHub Zendure Gielz1986 | Laatste release op GitHub  |  
 | Releasecheck | Up-to-date, Nieuwe release op GitHub of Pre-release actief  |
 | **Logbook (last 4 hours)** | **Information**|  
-| Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
+| Logbook                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
 
 ### Not present on dashboard
 
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| Dynamisch Recent Geladen                | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
-| Dynamisch Ontladen Loopt                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
-| Dynamisch Laden Loopt                   | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
-| Serienummer                             | Serienummer van de omvormer |
-| Batterij Serienummers                   | Serienummers van de batterijen om te gebruiken tijdens configuratie van `input_text.zendure_2400_ac_batterij_volgorde` |
-| Homewizard P1 Vermogen                  | Vermogen van je Homewizard P1 |
-| Vermogen Import                         | 0-2400 watt |
-| Vermogen Export                         | 0-2400 watt |
-| Relais Stand                            | Oplaadstand of Ontlaadstand |
+| Dynamic Recently Charged               | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
+| Dynamic Discharging Running                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
+| Dynamic Charging Running                   | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
+| Serienumber                             | Serienummer van de omvormer |
+| Battery Serienumbers                   | Serienummers van de batterijen om te gebruiken tijdens configuratie van `input_text.zendure_2400_ac_batterij_volgorde` |
+| Homewizard P1 Power                  | Vermogen van je Homewizard P1 |
+| Power Import                         | 0-2400 watt |
+| Power Export                         | 0-2400 watt |
+| Relay Mode                            | Oplaadstand of Ontlaadstand |
 | PV Import                       | Hoeveel KWH tot nu toe opgewekt met de aangesloten PV via offgrid/mppt |
