@@ -55,9 +55,9 @@
 | **Global** | **Information** |
 | Total Batteries &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 1–6 |
 | Total Capacity | 1.92 – 17.28 kWh |
-| WIFI Signal Strength | Excellent, Good, Weak or Poor |
+| WIFI Signal Strength | Excellent, Good, Weak or Bad |
 | Error | No notifications or See Zendure App |
-| Offgrid Mode | Disabled, Eco or Normal |
+| Offgrid Mode | Turned Off, Eco or Normal |
 | Calibrating | Yes during calibration, otherwise No |
 | Inverter Max. Charge Power | 0–2400 watt |
 | Inverter Max. Discharge Power | 0–2400 watt |
