@@ -68,8 +68,8 @@
 | **Relay Switches** | **Information** |
 | Relay Switches Today | Only switches are counted when power is applied to the relays. Wear is lower than usual because Zendure ramps up power gradually. 50–100 times per day is common for a relay with direct 100% power. |
 | **Calibrations** | **Information** |
-| Last Calibration |  |
-| Last Calibration Days |  |
+| Last Calibration | Last time the battery was charged to 100% and being calibrated. |
+| Last Calibration Days | Last time calibrated in days. For use in own automations. |
 | **Inverter Temperature** | **Information** |
 | Inverter Temperature | 0–100 °C |
 | **Batteries** | **Information** |
