@@ -19,7 +19,7 @@
 | Home Energy Meter Power | Homewizard P1 or alternative P1 sensor |
 | SOC-limit Status | Normal operation, Charge limit reached, and Discharge limit reached |
 | Indication Available Energy | 0 – 16.42 kWh (calculation includes `sensor.zendure_export_efficiency_24h` and `sensor.zendure_rte_total`, visible in extra attributes) |
-| Indication Remaining Discharge Time | hours – minutes (⚠️ Incorrect due to API bug) |
+| Indication Remaining Discharge Time | hours – minutes |
 | Charging Mode | Charging, Discharging or Standby |
 | Set Discharge Power | 0–2400 watt |
 | Set Charge Power | 0–2400 watt |
