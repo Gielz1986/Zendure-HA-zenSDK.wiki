@@ -50,23 +50,23 @@
 
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| **Globaal** | **Information** | 
-| Aantal Batterijen                       | 1-6 |
-| Totale Capaciteit                  | 1,92 - 17,28 kWh |
-| Signaalsterkte                          | Uitstekend, Goed, Zwak of Slecht |
+| **Global** | **Information** | 
+| Total Batteries                      | 1-6 |
+| Total Capacity                  | 1,92 - 17,28 kWh |
+| WIFI Signal Strength                         | Uitstekend, Goed, Zwak of Slecht |
 | Error                                   | Geen meldingen of Zie Zendure APP |
-| Offgrid Modus                             | Uitgeschakeld, Eco of Normaal |
-| Kalibreren                             | Ja tijdens kalibreren en anders Nee |
-| Omvormer Max. Oplaadvermogen            | 0-2400 watt |
-| Omvormer Max. Ontlaadvermogen           | 0-2400 watt |
-| Opslagmodus                             | Opslaan in RAM of Opslaan in Flash |
-| Batterijspanning                        | Voltage |
-| Minimale Laadpercentage                 | 5-100% |
-| Maximale Laadpercentage                 | 5-100% |
-| **Omvormer Temperatuur** | **Information** | 
-| Omvormer Temperatuur                    | 0-100 °C |
-| **Relais Schakelingen** | **Information** | 
-| Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| Offgrid Mode                             | Uitgeschakeld, Eco of Normaal |
+| Calibrating                             | Ja tijdens kalibreren en anders Nee |
+| Inverter Max. Charge Power            | 0-2400 watt |
+| Inverter Max. Discharge Power           | 0-2400 watt |
+| Storage Mode                            | Opslaan in RAM of Opslaan in Flash |
+| Battery Voltage                        | Voltage |
+| Minimum Electricity Level                 | 5-100% |
+| Maximum Electricity Level                | 5-100% |
+| **Relay Switches** | **Information** | 
+| Relay Switches Today    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
+| **Inverter Temperature** | **Information** | 
+| Inverter Temperature                   | 0-100 °C |
 | **Per Batterij** | **Information** | 
 | Batterij 1-6 Temperatuur                | 0-100 °C |
 | Batterij 1-6 Laadpercentage             | 5-100% |
