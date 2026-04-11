@@ -5,7 +5,7 @@
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
 | **Battery** | **Information** |
-| Operation Mode | See **Mode explanation at ✅ Battery allowed to operate** |
+| Operation Mode &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | See **Mode explanation at ✅ Battery allowed to operate** |
 | Manual Power | Used in **Manual** mode |
 | Power | -2400–2400 watt (import power and export power) |
 | Total Electricity Level | 5–100% |
@@ -53,7 +53,7 @@
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
 | **Global** | **Information** |
-| Total Batteries | 1–6 |
+| Total Batteries &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 1–6 |
 | Total Capacity | 1.92 – 17.28 kWh |
 | WIFI Signal Strength | Excellent, Good, Weak or Poor |
 | Error | No notifications or See Zendure App |
@@ -99,7 +99,7 @@
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
 | **Configuration (Basic)** | **Information** |
-| Zendure IP-address | **e.g. 192.168.0.172** – Found in the Zendure app under device information |
+| Zendure IP-address &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **e.g. 192.168.0.172** – Found in the Zendure app under device information |
 | Homewizard P1 IP-address | **e.g. 192.168.0.192** – Enable local API in the Homewizard app |
 | Standby Delay | **(Recommended: 15 minutes) 5–30 minutes** – Defines how quickly the inverter goes into full standby at 0 activity. Prevents ~19W idle consumption |
 | Set Default Settings | Once the battery is running, you can use this to apply the recommended settings below |
