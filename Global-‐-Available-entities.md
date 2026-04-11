@@ -34,9 +34,9 @@
 | Dynamic Manual Period | e.g. **G11:00;D12:00;G15:00** or **G11:00-13:00** |
 | Dynamic Manual Period Tomorrow | e.g. **G11:00;D12:00;G15:00** or **G11:00-13:00** |
 | Dynamic Spread Indication | Spread calculation |
-| Dynamic Spread Indication DSC | Spread calculation NOM, most expensive after first charge action |
+| Dynamic Spread Indication DSC | Spread calculation for Direct Self Consumption (DSC), most expensive after first charge action |
 | Dynamic Spread Indication Tomorrow | Spread calculation |
-| Dynamic Spread Indication DSC Tomorrow | Spread calculation NOM, most expensive after first charge action |
+| Dynamic Spread Indication DSC Tomorrow | Spread calculation for Direct Self Consumption (DSC), most expensive after first charge action |
 | Dynamic Lowest Price Period | Yes or No |
 | Dynamic Highest Price Period | Yes or No |
 | Dynamic Lowest Price X Period | 0–96 |
