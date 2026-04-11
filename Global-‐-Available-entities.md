@@ -93,35 +93,35 @@
 
 | **Entities** | **Information**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
-| **Configuratie (Basis)** | **Information**|  
-| Zendure 2400 AC IP-adres                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
-| Homewizard P1 IP-adres                  | bijvoorbeeld **192.168.0.192** – In de Homewizard app (lokale API aanzetten) |
-| Standby Vertraging                      | 5-30 minuten – Geef hier aan hoe snel de omvormer 100% in standby gaat bij 0 activiteit. Dit voorkomt sluipverbruik van +/- 19 watt |
-| Advies Instellingen Overnemen           | Zodra de batterij draait kun je met deze knop het instellingsadvies overnemen. |
-| **Configuratie (Opladen)** | **Information**|  
-| Max. Oplaadvermogen                     | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag laden. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
-| Opladen starten bij                     | -100--1000 watt – hier geef je aan wanneer de batterij exact begint met opladen. Daarna balanceert de batterij naar 0 - de extra oplaadmarge |
-| Oplaadmarge                             | 0-250 watt – Geef hier aan hoeveel minder je wilt meenemen tijdens opladen. Als je wat minder wilt opladen, in de zomer met voldoende opwek zou je dit zelfs op 200 kunnen zetten om import overdag 100% te voorkomen. (Zendure zelf hanteert hier 50 watt in HEMS) |
-| **Configuratie (Ontladen)** | **Information**|  
-| Max. Ontlaadvermogen                    | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag ontladen. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
-| Ontladen starten bij                    | 100-500 watt – hier geef je aan wanneer de batterij exact begint met ontladen. Daarna balanceert de batterij naar 0 + de extra ontlaadmarge |
-| Ontlaadmarge                            | 0-250 watt – Geef hier aan hoeveel je extra wilt meenemen tijdens ontladen. Als je wat meer wilt ontladen dan noodzakelijk is |
-| **Configuratie (Optioneel)** | **Information**|  
-| Afwijkende P1 Sensor                    | bijvoorbeeld `sensor.eigen_P1` – je eigen afwijkende P1 sensor toevoegen waarbij +watt afname is en -watt teruglevering (vul je hier je eigen sensor in dan is deze altijd leidend). [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/2-%E2%80%90-Afwijkende-P1-CT-meters-(API's)) voor afwijkende P1/CT API's. |
-| Batterij Volgorde | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
-| **Configuratie (Dynamisch)** | **Information**|  
-| Dynamisch Nordpool Sensor               | bijvoorbeeld `sensor.nordpool_kwh_nl_eur_3_09_0` |
-| Dynamisch Minimale Spread               | Gebruikt in modus **Dynamisch NOM**, **Dynamisch NOM (Duur)** en **Dynamisch Handelen**. Boven minimale spread laden |
-| Dynamisch 15 Minuten                    | Prijzen in 15 minuten ipv 1 uur prijzen |
-| **Configuratie (Dashboard)** | **Information**|  
-| Help Tonen Op Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
+| **Configuration (Basic)** | **Information**|  
+| Zendure IP-address               | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
+| Homewizard P1 IP-address                 | bijvoorbeeld **192.168.0.192** – In de Homewizard app (lokale API aanzetten) |
+| Standby Delay                    | 5-30 minuten – Geef hier aan hoe snel de omvormer 100% in standby gaat bij 0 activiteit. Dit voorkomt sluipverbruik van +/- 19 watt |
+| Set Default Settings           | Zodra de batterij draait kun je met deze knop het instellingsadvies overnemen. |
+| **Configuration (Charging)** | **Information**|  
+| Maximum Charge Power                     | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag laden. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
+| Start Charging At                     | -100--1000 watt – hier geef je aan wanneer de batterij exact begint met opladen. Daarna balanceert de batterij naar 0 - de extra oplaadmarge |
+| Charge Buffer                            | 0-250 watt – Geef hier aan hoeveel minder je wilt meenemen tijdens opladen. Als je wat minder wilt opladen, in de zomer met voldoende opwek zou je dit zelfs op 200 kunnen zetten om import overdag 100% te voorkomen. (Zendure zelf hanteert hier 50 watt in HEMS) |
+| **Configuration (Discharging)** | **Information**|  
+| Maximum Discharge Power                    | 800-2400 watt – Geef hier aan met hoeveel vermogen hij maximaal mag ontladen. Bij meerdere omvormers via Node-RED kan dit tot 4800 watt |
+| Start Discharging At                   | 100-500 watt – hier geef je aan wanneer de batterij exact begint met ontladen. Daarna balanceert de batterij naar 0 + de extra ontlaadmarge |
+| Discharge Buffer                            | 0-250 watt – Geef hier aan hoeveel je extra wilt meenemen tijdens ontladen. Als je wat meer wilt ontladen dan noodzakelijk is |
+| **Configuration (Optional)** | **Information**|  
+| Home Energy Meter Sensor                    | bijvoorbeeld `sensor.eigen_P1` – je eigen afwijkende P1 sensor toevoegen waarbij +watt afname is en -watt teruglevering (vul je hier je eigen sensor in dan is deze altijd leidend). [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/2-%E2%80%90-Afwijkende-P1-CT-meters-(API's)) voor afwijkende P1/CT API's. |
+| Battery Order | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
+| **Configuration (Dynamic)** | **Information**|  
+| Dynamic Nordpool Sensor               | bijvoorbeeld `sensor.nordpool_kwh_nl_eur_3_09_0` |
+| Dynamic Minimal Spread               | Gebruikt in modus **Dynamisch NOM**, **Dynamisch NOM (Duur)** en **Dynamisch Handelen**. Boven minimale spread laden |
+| Dynamic 15 Minutes Interval                    | Prijzen in 15 minuten ipv 1 uur prijzen |
+| **Configuration (Dashboard)** | **Information**|  
+| Show Help On Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
 | PV Tonen op Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
 | Dynamisch Tonen op Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
-| **Versiebeheer** | **Informatie**|  
-| Configuratie Versie                     | Toont de versie van de entiteiten configuratie | 
+| **Version** | **Informatie**|  
+| Version                     | Toont de versie van de entiteiten configuratie | 
 | GitHub Zendure-HA-zenSDK (Gielz1986) | Laatste release op GitHub  |  
 | Releasecheck | Up-to-date, Nieuwe release op GitHub of Pre-release actief  |
-| **Logboek (afgelopen 4 uur)** | **Information**|  
+| **Logbook (last 4 hours)** | **Information**|  
 | Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
 
 ### Not present on dashboard
