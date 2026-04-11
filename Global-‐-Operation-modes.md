@@ -1,5 +1,3 @@
-## Mode Explanation
-
 | Mode | Operation | Purpose |
 |-----------------------------|----------------------------------------|----------------------------------------|
 | Standby | Fully switches to standby and `sensor.zendure_storage_mode` will change to **Flash Memory**. This results in 0 watts on a kWh MID meter. | 100% standby, the battery still uses about 0.2 kWh per day. |
