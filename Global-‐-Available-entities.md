@@ -18,7 +18,7 @@
 | **Control** | **Information** |
 | Home Energy Meter Power | Homewizard P1 or alternative P1 sensor |
 | SOC-limit Status | Normal operation, Charge limit reached, and Discharge limit reached |
-| Indication Available Energy | 0 – 16.42 kWh (calculation includes `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` and `sensor.zendure_2400_ac_rte_totaal`, visible in extra attributes) |
+| Indication Available Energy | 0 – 16.42 kWh (calculation includes `sensor.zendure_export_efficiency_24h` and `sensor.zendure_rte_total`, visible in extra attributes) |
 | Indication Remaining Discharge Time | hours – minutes (⚠️ Incorrect due to API bug) |
 | Charging Mode | Charging, Discharging or Standby |
 | Set Discharge Power | 0–2400 watt |
@@ -139,7 +139,7 @@
 | Dynamic Discharging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
 | Dynamic Charging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
 | Serienumber | Serial number of the inverter |
-| Battery Serienumbers | Serial numbers of the batteries to use during configuration of `input_text.zendure_2400_ac_batterij_volgorde` |
+| Battery Serienumbers | Serial numbers of the batteries to use during configuration of `input_text.zendure_setting_battery_order` |
 | Homewizard P1 Power | Power of your Homewizard P1 |
 | Power Import | 0–2400 watt |
 | Power Export | 0–2400 watt |
