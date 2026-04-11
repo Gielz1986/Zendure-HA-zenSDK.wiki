@@ -1,6 +1,6 @@
 
 ### Tabblad 1
-<img alt="image" src="https://github.com/user-attachments/assets/81f9d238-de12-4044-ba46-26937be0533d" />
+<img alt="image" src="https://github.com/user-attachments/assets/d9efa48e-51b4-4b28-9ff4-4182611c1af1" />
 
 | **Entiteiten** | **Informatie** | 
 | --------------------------------------- | ---------------------------------------------------------------------- |
@@ -46,7 +46,7 @@
 | Dynamisch Duurste X Periode Morgen      | 0-96 |
 
 ### Tabblad 2
-<img alt="image" src="https://github.com/user-attachments/assets/231f015a-14f5-4646-a402-913276678f68" />
+<img alt="image" src="https://github.com/user-attachments/assets/100c780c-9b5f-44e5-ab50-aacd3937fe49" />
 
 
 | **Entiteiten** | **Informatie**| 
@@ -81,7 +81,12 @@
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
 ### Tabblad 3
-<img alt="image" src="https://github.com/user-attachments/assets/06249bf4-17a0-4d62-a011-b58619027cf9" />
+<img alt="image" src="https://github.com/user-attachments/assets/add42561-4763-48bc-bc5f-ec4d59b2dfcf" />
+
+
+
+### Tabblad 4
+<img alt="image" src="https://github.com/user-attachments/assets/fc822322-3dcf-4a62-a97a-1c559e9f3255" />
 
 
 | **Entiteiten** | **Informatie**| 
@@ -130,3 +135,4 @@
 | Vermogen Import                         | 0-2400 watt |
 | Vermogen Export                         | 0-2400 watt |
 | Relais Stand                            | Oplaadstand of Ontlaadstand |
+| PV Import                       | Hoeveel KWH tot nu toe opgewekt met de aangesloten PV via offgrid/mppt |
