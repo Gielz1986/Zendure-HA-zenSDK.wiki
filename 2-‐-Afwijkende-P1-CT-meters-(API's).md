@@ -2,7 +2,7 @@
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
 
 
-⚠️ Zorg dat de **lokale API** aangevinkt is in de Energy APP van Homewizard.
+⚠️ **local API** must be enabled in Energy APP.
 
 ```
 
@@ -22,7 +22,7 @@ rest:
 ### Homewizard P1 API V2
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/2e737f7a-8e27-47e5-bda0-ecb56aaf1c55" />
 
-⚠️ Hiervoor moet eerst een token aangemaakt worden; https://api-documentation.homewizard.com/docs/v2/authorization
+⚠️ Token is needed; https://api-documentation.homewizard.com/docs/v2/authorization
 
 ```
 rest:
@@ -63,7 +63,7 @@ rest:
 ### Ecotracker P1 API
 <img width="117" height="171" alt="image" src="https://github.com/user-attachments/assets/947717a0-12ac-4cc8-8c4f-292aba18103f" />
 
-⚠️ Zorg dat **Lokale HTTP-server** is ingeschakeld in de Ecotracker app.
+⚠️ **Local HTTP-server** has to be enabled in Ecotracker app.
 
 ```
 
