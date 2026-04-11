@@ -45,6 +45,8 @@
 | Dynamisch Goedkoopste X Periode Morgen  | 0-96 |
 | Dynamisch Duurste X Periode Morgen      | 0-96 |
 
+---
+
 ### Tabblad 2
 <img alt="image" src="https://github.com/user-attachments/assets/100c780c-9b5f-44e5-ab50-aacd3937fe49" />
 
@@ -83,10 +85,12 @@
 | Efficiëntie Export                      | 0-100% |
 | Efficiëntie Export (24u gemiddelde)     | 0-100% |
 
+---
+
 ### Tabblad 3
 <img alt="image" src="https://github.com/user-attachments/assets/add42561-4763-48bc-bc5f-ec4d59b2dfcf" />
 
-
+---
 
 ### Tabblad 4
 <img alt="image" src="https://github.com/user-attachments/assets/fc822322-3dcf-4a62-a97a-1c559e9f3255" />
@@ -124,6 +128,8 @@
 | Releasecheck | Up-to-date, Nieuwe release op GitHub of Pre-release actief  |
 | **Logboek (afgelopen 4 uur)** | **Informatie**|  
 | Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
+
+---
 
 ### Niet op dashboard aanwezig
 
