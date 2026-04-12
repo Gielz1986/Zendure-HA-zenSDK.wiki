@@ -9,5 +9,5 @@
 | Dynamic Trading + Smart Matching | ⚠️ Note: Only usable with Nordpool sensor. <br><br>  First define how many hours you want to charge during the cheapest periods via `input_number.dynamic_lowest_price_x_period` (e.g. 3 hours). Then define the most expensive hours via `input_number.dynamic_highest_price_x_period` (e.g. 3 hours). When `sensor.dynamic_lowest_price_period` is YES, charging starts if `sensor.dynamic_spread_indication` is higher than `input_number.dynamic_setting_minimal_spread`. If the cheapest period remains active for a long time, charging resumes only after the battery drops to 90%. When `sensor.dynamic_highest_price_period` is YES, it discharges at maximum power; otherwise, it maintains zero import. | Buy and sell energy + maintain zero import. |
 | Smart Discharge Only | Identical to **Smart Matching**, but without charging. |  |
 | Smart Charge Only | Identical to **Smart Matching**, but without discharging. |  |
-| Quick Charge | Charges quickly at the maximum power set in `input_number.zendure_2400_ac_max_oplaadvermogen`. |  |
-| Quick Discharge | Discharges quickly at the maximum power set in `input_number.zendure_2400_ac_max_ontlaadvermogen`. |  |
+| Quick Charge | Charges quickly at the maximum power set in `input_number.zendure_setting_max_charge_power`. |  |
+| Quick Discharge | Discharges quickly at the maximum power set in `input_number.zendure_setting_max_discharge_power`. |  |
