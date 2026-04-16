@@ -8,7 +8,7 @@
 | Operation Mode &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [Go to WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/Global-%E2%80%90-Operation-modes) for an explanation of the different modes. |
 | Manual Power | Used in **Manual** mode |
 | Power | -2400–2400 watt (import power and export power) |
-| Total Electricity Level | 5–100% |
+| Total State Of Charge | 5–100% |
 | Relay Switches Today | Only switches are counted when power is applied to the relays. Wear is lower than usual because Zendure ramps up power gradually. 50–100 times per day is common for a relay with direct 100% power. |
 | **PV** | **Information** |
 | PV Passthrough | PV Offline, Battery or Home |
@@ -63,8 +63,8 @@
 | Inverter Max. Discharge Power | 0–2400 watt |
 | Storage Mode | RAM Memory or Flash Memory |
 | Battery Voltage | Voltage |
-| Minimum Electricity Level | 5–100% |
-| Maximum Electricity Level | 5–100% |
+| Minimum State Of Charge | 5–100% |
+| Maximum State Of Charge | 5–100% |
 | **Relay Switches** | **Information** |
 | Relay Switches Today | Only switches are counted when power is applied to the relays. Wear is lower than usual because Zendure ramps up power gradually. 50–100 times per day is common for a relay with direct 100% power. |
 | **Calibrations** | **Information** |
@@ -74,7 +74,7 @@
 | Inverter Temperature | 0–100 °C |
 | **Batteries** | **Information** |
 | Battery 1-6 Temperature | 0–100 °C |
-| Battery 1-6 Electricity Level | 5–100% |
+| Battery 1-6 State Of Charge | 5–100% |
 | **Import Efficiency (Indication)** | **Information** |
 | Power Import DC | 0–2400 watt |
 | Import Efficiency | 0–100% |
@@ -138,8 +138,8 @@
 | Dynamic Recently Charged | Automatically toggled on and off to prevent charging behavior of 99>100>99>100 SOC |
 | Dynamic Discharging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
 | Dynamic Charging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
-| Serienumber | Serial number of the inverter |
-| Battery Serienumbers | Serial numbers of the batteries to use during configuration of `input_text.zendure_setting_battery_order` |
+| Serial Number | Serial number of the inverter |
+| Battery Serial Numbers | Serial numbers of the batteries to use during configuration of `input_text.zendure_setting_battery_order` |
 | Homewizard P1 Power | Power of your Homewizard P1 |
 | Power Import | 0–2400 watt |
 | Power Export | 0–2400 watt |
