@@ -100,6 +100,9 @@
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
+| **Connected Zendure** | **Information** |
+| Serial Number | Serial number of the inverter |
+| Gielz Automation Last Time Executed | Checks whether the automation is running. If it is not, a red cross will appear after 2 minutes |
 | **Configuration (Basic)** | **Information** |
 | Zendure IP-address &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **e.g. 192.168.0.172** – Found in the Zendure app under device information |
 | Homewizard P1 IP-address | **e.g. 192.168.0.192** – Enable local API in the Homewizard app |
@@ -144,7 +147,6 @@
 | Dynamic Recently Charged | Automatically toggled on and off to prevent charging behavior of 99>100>99>100 SOC |
 | Dynamic Discharging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
 | Dynamic Charging Running | Automatically toggled on and off. Necessary for control but can also be used to see when it has run |
-| Serial Number | Serial number of the inverter |
 | Battery Serial Numbers | Serial numbers of the batteries to use during configuration of `input_text.zendure_setting_battery_order` |
 | Homewizard P1 Power | Power of your Homewizard P1 |
 | Power Import | 0–2400 watt |
