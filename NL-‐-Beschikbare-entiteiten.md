@@ -77,6 +77,7 @@
 | **Per Batterij** | **Informatie** | 
 | Batterij 1-6 Temperatuur                | 0-100 °C |
 | Batterij 1-6 Laadpercentage             | 5-100% |
+| Batterij 1-6 Celbalans | Uitstekend, Goed, Lichte Onbalans en Onbalans. Als de batterij in standby is zullen de cellen in een aantal uren balanceren. |
 | **Efficiëntie Import (Indicatief)** | **Informatie** | 
 | Vermogen Import (DC)                    | 0-2400 watt |
 | Efficiëntie Import                      | 0-100% |
