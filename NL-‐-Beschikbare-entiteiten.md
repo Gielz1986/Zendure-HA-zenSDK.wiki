@@ -130,12 +130,12 @@
 | Help Tonen Op Dashboard | Vink dit aan om de helpteksten te tonen bij de meest relevante onderdelen.  |  
 | PV Tonen op Dashboard | Vink dit aan om de verbonden (offgrid/mppt) PV te tonen op het dashboard.  |
 | Dynamisch Tonen op Dashboard | Vink dit aan om de dynamische sturing te tonen op het dashboard.  |  
+| **Logboek (afgelopen 4 uur)** | **Informatie**|  
+| Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
 | **Versiebeheer** | **Informatie**|  
 | Configuratie Versie                     | Toont de versie van de entiteiten configuratie | 
 | GitHub Zendure-HA-zenSDK (Gielz1986) | Laatste release op GitHub  |  
 | Releasecheck | Up-to-date, Nieuwe release op GitHub of Pre-release actief  |
-| **Logboek (afgelopen 4 uur)** | **Informatie**|  
-| Logboek                   | Toont wat de batterij heeft gedaan van de afgelopen 4 uur. | 
 
 ---
 
