@@ -156,3 +156,5 @@
 | Vermogen Export                         | 0-2400 watt |
 | Relais Stand                            | Oplaadstand of Ontlaadstand |
 | PV Import                       | Hoeveel KWH tot nu toe opgewekt met de aangesloten PV via offgrid/mppt |
+| Vermogen Van Huis                         | 0-2400 watt |
+| Vermogen Naar Huis                        | 0-2400 watt |
