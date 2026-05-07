@@ -74,6 +74,7 @@
 | **Batteries** | **Information** |
 | Battery 1-6 Temperature | 0–100 °C |
 | Battery 1-6 State Of Charge | 5–100% |
+| Battery 1-6 Cell Balance | Excellent, Good, Slight Imbalance and Imbalanced. When the battery is in standby the cells will be balanced in a couple of hours. |
 | **Import Efficiency (Indication)** | **Information** |
 | Power Import DC | 0–2400 watt |
 | Import Efficiency | 0–100% |
