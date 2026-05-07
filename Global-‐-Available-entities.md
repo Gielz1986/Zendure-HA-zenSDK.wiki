@@ -7,6 +7,7 @@
 | Operation Mode &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [Go to WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/Global-%E2%80%90-Operation-modes) for an explanation of the different modes. |
 | Manual Power | Used in **Manual** mode |
 | Power | -2400–2400 watt (import power and export power) |
+| Power Offgrid Outlet | -2400–2400 watt (import power and export power) |
 | Total State Of Charge | 5–100% |
 | Relay Switches Today | Only switches are counted when power is applied to the relays. Wear is lower than usual because Zendure ramps up power gradually. 50–100 times per day is common for a relay with direct 100% power. |
 | **PV** | **Information** |
