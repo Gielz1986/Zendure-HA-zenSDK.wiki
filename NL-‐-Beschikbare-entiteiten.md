@@ -49,7 +49,7 @@
 ---
 
 ### Tabblad 2
-<img alt="image" src="https://github.com/user-attachments/assets/100c780c-9b5f-44e5-ab50-aacd3937fe49" />
+<img alt="image" src="https://github.com/user-attachments/assets/210879f4-937a-4f79-8bcb-64951b33f6a9" />
 
 
 | **Entiteiten** | **Informatie**| 
