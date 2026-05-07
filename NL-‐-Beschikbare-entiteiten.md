@@ -20,7 +20,9 @@
 | P1 Aansturing Vermogen                  | Homewizard P1 of afwijkende P1 sensor |
 | SOC-limiet Status                       | Normale werking, Laadlimiet bereikt, en Ontlaadlimiet bereikt |
 | Indicatie Beschikbare Energie           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_export_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
+| Indicatie Benodigde Energie           | 0 - 16,42 kWh (hierbij wordt rekening gehouden in de berekening met `sensor.zendure_2400_ac_efficientie_import_24u_gemiddelde` en `sensor.zendure_2400_ac_rte_totaal` wat zichtbaar is in de extra attributen) |
 | Resterende Ontlaad Tijd                 | uur - minuten |
+| Resterende Oplaad Tijd                 | uur - minuten |
 | Modus                                   | Opladen, Ontladen of Standby |
 | Ingesteld Ontlaadvermogen               | 0-2400 watt |
 | Ingesteld Oplaadvermogen                | 0-2400 watt |
