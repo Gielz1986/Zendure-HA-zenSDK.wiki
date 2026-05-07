@@ -18,7 +18,9 @@
 | Home Energy Meter Power | Homewizard P1 or alternative P1 sensor |
 | SOC-limit Status | Normal operation, Charge limit reached, and Discharge limit reached |
 | Indication Available Energy | 0 – 16.42 kWh (calculation includes `sensor.zendure_export_efficiency_24h` and `sensor.zendure_rte_total`, visible in extra attributes) |
+| Indication Required Energy | 0 – 16.42 kWh (calculation includes `sensor.zendure_import_efficiency_24h` and `sensor.zendure_rte_total`, visible in extra attributes) |
 | Indication Remaining Discharge Time | hours – minutes |
+| Indication Remaining Charge Time | hours – minutes |
 | Charging Mode | Charging, Discharging or Standby |
 | Set Discharge Power | 0–2400 watt |
 | Set Charge Power | 0–2400 watt |
@@ -111,6 +113,10 @@
 | Maximum Discharge Power | **800–2400W** – Maximum discharge power (up to 4800W with multiple inverters via Node-RED) |
 | Start Discharging At | **(Recommended: 100W) 100–500W** – Defines when discharging starts |
 | Discharge Buffer | **(Recommended: 5W) 0–250W** – Extra margin for discharging |
+| **Configuration (State Of Charge)** |**Information**|  
+| SOC Protection Disabled | Check this to disable the dual SOC protection. When the battery drops below the minimum allowed charge percentage, it will no longer automatically recharge. It will wait until the BMS (Battery Management System) takes action. |  
+| Min. State Of Charge | **(Recommended: 10%) 5% to 50%** – Set the minimum allowed state of charge percentage here. | 
+| Max. State Of Charge | **(Recommended: 100%) 70% to 100%** – Set the maximum allowed state of charge percentage here. At 100%, an SOC calibration is performed to accurately estimate the state of charge level. | 
 | **Configuration (Optional)** | **Information** |
 | Home Energy Meter Sensor | **e.g. sensor.custom_energy** – Add your own home energy sensor (+watt import / -watt export). This will take priority. |
 | Battery Order | **e.g. 1;5;3;4;2** – Manually define battery order based on serial numbers and physical stacking |
