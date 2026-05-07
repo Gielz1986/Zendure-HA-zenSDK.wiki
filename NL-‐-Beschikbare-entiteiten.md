@@ -1,6 +1,7 @@
 
 ### Tabblad 1
-<img alt="image" src="https://github.com/user-attachments/assets/d9efa48e-51b4-4b28-9ff4-4182611c1af1" />
+<img alt="image" src="https://github.com/user-attachments/assets/8244eeb5-ce11-41be-b413-45000fb0cbc6" />
+
 
 | **Entiteiten** | **Informatie** | 
 | --------------------------------------- | ---------------------------------------------------------------------- |
@@ -93,7 +94,7 @@
 ---
 
 ### Tabblad 4
-<img alt="image" src="https://github.com/user-attachments/assets/fc822322-3dcf-4a62-a97a-1c559e9f3255" />
+<img alt="image" src="https://github.com/user-attachments/assets/eaf4fb80-0f96-4431-8da4-deb572489aef" />
 
 
 | **Entiteiten** | **Informatie**| 
