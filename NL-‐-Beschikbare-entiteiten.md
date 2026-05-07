@@ -9,6 +9,7 @@
 | Modus Selecteren&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                        | [Ga naar WIKI](https://github.com/Gielz1986/Zendure-HA-zenSDK/wiki/NL-%E2%80%90-Modussen) voor uitleg over de verschillende modussen. |
 | Handmatig Vermogen                      | Gebruikt in modus **Handmatig** |
 | Vermogen Aansturing                     | -2400-2400 watt (vermogen import en vermogen export) |
+| Vermogen Offgrid Stopcontact            | -2400-2400 watt (vermogen import en vermogen export) |
 | Laadpercentage                          | 5-100% |
 | Relais Schakelingen Totaal (Vandaag)    | Hier worden alleen schakelingen geteld wanneer er vermogen op de relais komt. De slijtage is lager dan gebruikelijk omdat het vermogen opbouwend is bij Zendure. 50-100 keer per dag is gebruikelijk bij een relais met direct 100% vermogen. |
 | **PV** | **Informatie** | 
