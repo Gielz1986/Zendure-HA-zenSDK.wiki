@@ -1,6 +1,5 @@
 ## Tab 1
-
-<img alt="image" src="https://github.com/user-attachments/assets/1acf97a7-16fc-49ea-ac2a-e2ad604b7c2b" />
+<img alt="image" src="https://github.com/user-attachments/assets/64f05590-505d-4bc3-bb1f-68a56f70e497" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
@@ -48,7 +47,7 @@
 
 ## Tab 2
 
-<img alt="image" src="https://github.com/user-attachments/assets/1b3a5e3e-e8f5-433d-9616-d516a57bc57b" />
+<img alt="image" src="https://github.com/user-attachments/assets/ed36636d-fa63-43ba-8b4f-35c3c2b00548" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
@@ -94,7 +93,7 @@
 
 ## Tab 4
 
-<img alt="image" src="https://github.com/user-attachments/assets/94b63922-a68d-41e2-a765-a48ae00ae689" />
+<img alt="image" src="https://github.com/user-attachments/assets/14ea411d-6e5e-4be4-924d-2b16bdb6073b" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
