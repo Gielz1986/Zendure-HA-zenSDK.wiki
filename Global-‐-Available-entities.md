@@ -128,12 +128,12 @@
 | Show Help On Dashboard | Enable to show help text on the dashboard |
 | Show PV On Dashboard | Enable to show connected (offgrid/mppt) PV on the dashboard |
 | Show Dynamic On Dashboard | Enable to show dynamic control on the dashboard |
+| **Logbook (last 4 hours)** | **Information** |
+| Logbook | Shows what the battery has done over the past 4 hours |
 | **Version** | **Information** |
 | Configuration Version | Shows the version of the entity configuration |
 | GitHub Zendure Gielz1986 | Latest release on GitHub |
 | Releasecheck | Up-to-date, New release on GitHub or Pre-release active |
-| **Logbook (last 4 hours)** | **Information** |
-| Logbook | Shows what the battery has done over the past 4 hours |
 
 ---
 
