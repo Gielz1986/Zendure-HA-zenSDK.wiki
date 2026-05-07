@@ -154,3 +154,5 @@
 | Power Export | 0–2400 watt |
 | Relay Mode | Charging mode or Discharging mode |
 | PV Import | How many kWh generated so far with the connected PV via offgrid/mppt |
+| Power To Home | 0–2400 watt |
+| Power From Home | 0–2400 watt |
