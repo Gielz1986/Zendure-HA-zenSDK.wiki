@@ -102,6 +102,9 @@
 
 | **Entiteiten** | **Informatie**| 
 | --------------------------------------- | ---------------------------------------------------------------------- |  
+| **Gekoppelde Zendure** | **Informatie** |
+| Serienummer | Serienummer van de omvormer |
+| Gielz Automatisering Laatste Keer Uitgevoerd | Controleert of de automatisering actief is. Zo niet, dan verschijnt er na 2 minuten een rood kruis |
 | **Configuratie (Basis)** | **Informatie**|  
 | Zendure 2400 AC IP-adres &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                | bijvoorbeeld **192.168.0.172** – In de Zendure app onder device Information |
 | Homewizard P1 IP-adres                  | bijvoorbeeld **192.168.0.192** – In de Homewizard app (lokale API aanzetten) |
@@ -146,7 +149,6 @@
 | Dynamisch Recent Geladen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;              | Word automatisch aan en uit gezet. Om te voorkomen dat er laadgedrag van 99>100>99>100 SOC ontstaat |
 | Dynamisch Ontladen Loopt                | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
 | Dynamisch Laden Loopt                   | Word automatisch aan en uit gezet. Noodzakelijk voor de aansturing maar kan ook gebruikt worden om te zien wanneer het heeft gelopen |
-| Serienummer                             | Serienummer van de omvormer |
 | Batterij Serienummers                   | Serienummers van de batterijen om te gebruiken tijdens configuratie van `input_text.zendure_2400_ac_batterij_volgorde` |
 | Homewizard P1 Vermogen                  | Vermogen van je Homewizard P1 |
 | Vermogen Import                         | 0-2400 watt |
