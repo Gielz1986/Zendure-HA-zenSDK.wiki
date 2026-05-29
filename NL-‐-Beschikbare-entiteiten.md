@@ -1,6 +1,6 @@
 
 ### Tabblad 1
-<img alt="image" src="https://github.com/user-attachments/assets/8244eeb5-ce11-41be-b413-45000fb0cbc6" />
+<img alt="image" src="https://github.com/user-attachments/assets/314da6c9-58f1-414d-a277-7feca6444d7e" />
 
 
 | **Entiteiten** | **Informatie** | 
@@ -52,7 +52,7 @@
 ---
 
 ### Tabblad 2
-<img alt="image" src="https://github.com/user-attachments/assets/210879f4-937a-4f79-8bcb-64951b33f6a9" />
+<img alt="image" src="https://github.com/user-attachments/assets/e30c7960-7079-4bb6-818a-ac87f6b25876" />
 
 
 | **Entiteiten** | **Informatie**| 
@@ -63,6 +63,7 @@
 | Signaalsterkte                          | Uitstekend, Goed, Zwak of Slecht |
 | Error                                   | Geen meldingen of Zie Zendure APP |
 | Offgrid Modus                             | Uitgeschakeld, Eco of Normaal |
+| PV Export Modus                            | Verboden of Toegestaan |
 | Kalibreren                             | Ja tijdens kalibreren en anders Nee |
 | Omvormer Max. Oplaadvermogen            | 0-2400 watt |
 | Omvormer Max. Ontlaadvermogen           | 0-2400 watt |
