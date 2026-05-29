@@ -1,5 +1,5 @@
 ## Tab 1
-<img alt="image" src="https://github.com/user-attachments/assets/64f05590-505d-4bc3-bb1f-68a56f70e497" />
+<img alt="image" src="https://github.com/user-attachments/assets/baebcdf4-249e-4d83-9c39-b42c0ff74415" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
@@ -50,7 +50,7 @@
 
 ## Tab 2
 
-<img alt="image" src="https://github.com/user-attachments/assets/ed36636d-fa63-43ba-8b4f-35c3c2b00548" />
+<img alt="image" src="https://github.com/user-attachments/assets/eebb5b87-08ca-4ff1-9644-01ed472a6ec6" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
@@ -60,6 +60,7 @@
 | WIFI Signal Strength | Excellent, Good, Weak or Bad |
 | Error | No notifications or See Zendure App |
 | Offgrid Mode | Turned Off, Eco or Normal |
+| PV Export Mode | Allowed or Forbidden |
 | Calibrating | Yes during calibration, otherwise No |
 | Inverter Max. Charge Power | 0–2400 watt |
 | Inverter Max. Discharge Power | 0–2400 watt |
