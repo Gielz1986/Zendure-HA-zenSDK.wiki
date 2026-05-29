@@ -98,7 +98,7 @@
 ---
 
 ### Tabblad 4
-<img alt="image" src="https://github.com/user-attachments/assets/eaf4fb80-0f96-4431-8da4-deb572489aef" />
+<img alt="Instellingen-290526" src="https://github.com/user-attachments/assets/0ed533da-85ef-4c80-b624-0fa96135cdc2" />
 
 
 | **Entiteiten** | **Informatie**| 
