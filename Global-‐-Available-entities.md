@@ -97,7 +97,7 @@
 
 ## Tab 4
 
-<img alt="image" src="https://github.com/user-attachments/assets/14ea411d-6e5e-4be4-924d-2b16bdb6073b" />
+<img alt="Global-Settings-290526" src="https://github.com/user-attachments/assets/dc3bd2cc-6709-4235-95e0-2bdd6a48050f" />
 
 | **Entities** | **Information**|
 |----------------------------------------|-----------------------------------------------------------------------|
