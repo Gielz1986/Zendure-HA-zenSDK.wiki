@@ -121,6 +121,8 @@
 | SOC Protection Disabled | Check this to disable the dual SOC protection. When the battery drops below the minimum allowed charge percentage, it will no longer automatically recharge. It will wait until the BMS (Battery Management System) takes action. |  
 | Min. State Of Charge | **(Recommended: 10%) 5% to 50%** – Set the minimum allowed state of charge percentage here. | 
 | Max. State Of Charge | **(Recommended: 100%) 70% to 100%** – Set the maximum allowed state of charge percentage here. At 100%, an SOC calibration is performed to accurately estimate the state of charge level. | 
+| **Configuration (PV)** |**Information**|  
+| PV Export Disabled    | Check this to disable the pv export. When the battery is full it will no longer export the energy of connected solarpanels. | 
 | **Configuration (Optional)** | **Information** |
 | Home Energy Meter Sensor | **e.g. sensor.custom_energy** – Add your own home energy sensor (+watt import / -watt export). This will take priority. |
 | Battery Order | **e.g. 1;5;3;4;2** – Manually define battery order based on serial numbers and physical stacking |
