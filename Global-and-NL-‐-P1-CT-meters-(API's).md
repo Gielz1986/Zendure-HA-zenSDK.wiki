@@ -1,4 +1,4 @@
-## #️⃣ Configuration and Restart
+## Configuration and Restart
 
 1. Create a **backup** of your `configuration.yaml`.
 2. Edit your `configuration.yaml` file and add one of the **REST energy meter** configurations listed below. In this example, we use the **Zendure P1**.
