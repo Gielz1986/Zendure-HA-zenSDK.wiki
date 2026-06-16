@@ -12,6 +12,7 @@
 4. Restart Home Assistant.
 5. The energy meter will now be available in Home Assistant under its unique ID. For example: `sensor.P1_Zendure_API`
 6. You can now add this sensor to `input_text.home_energy_setting_meter_sensor` (Global) or `input_text.afwijkende_p1_sensor` (NL).
+7. Configure a static IP address for the energy meter in your router's DHCP settings to prevent the IP address from changing.
 
 ---
 
