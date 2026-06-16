@@ -13,6 +13,8 @@
 5. The energy meter will now be available in Home Assistant under its unique ID. For example: `sensor.P1_Homewizard_API_V1`
 6. You can now add this sensor to `input_text.home_energy_setting_meter_sensor` (Global) or `input_text.afwijkende_p1_sensor` (NL).
 
+---
+
 ### Homewizard P1 API V1
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
 
@@ -33,6 +35,8 @@ rest:
         device_class: power
 
 ```
+
+---
  
 ### Homewizard P1 API V2
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/2e737f7a-8e27-47e5-bda0-ecb56aaf1c55" />
@@ -56,6 +60,8 @@ rest:
 
 ```
 
+---
+
 ### Zendure P1 API
 <img width="156" height="170" alt="image" src="https://github.com/user-attachments/assets/8535dff6-60c9-42e2-bbe5-dc6c3bef6a07" />
 
@@ -74,6 +80,8 @@ rest:
         state_class: measurement
 
 ```
+
+---
 
 ### Ecotracker P1 API
 <img width="117" height="171" alt="image" src="https://github.com/user-attachments/assets/947717a0-12ac-4cc8-8c4f-292aba18103f" />
@@ -95,6 +103,8 @@ rest:
 
 ```
 
+---
+
 ### Zendure CT API
 <img width="104" height="159" alt="image" src="https://github.com/user-attachments/assets/5aef4d5f-da7c-4261-965d-2851b58920f4" />
 
@@ -113,6 +123,8 @@ rest:
         state_class: measurement
 
 ```
+
+---
 
 ### Shelly Pro 3EM API
 <img width="90" height="122" alt="image" src="https://github.com/user-attachments/assets/d9831247-1d88-4a3a-b49d-dd831a2b28ed" />
