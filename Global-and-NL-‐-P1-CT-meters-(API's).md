@@ -1,16 +1,12 @@
 ## #️⃣ Configuration and Restart
 
 1. Create a **backup** of your `configuration.yaml`.
-2. Edit your `configuration.yaml` file and add one of the **REST energy meter** configurations listed below. In this example, we use the **Homewizard P1 API V1**.
-
-   <img src="https://github.com/user-attachments/assets/4ed3d461-8988-4e76-83ab-15d10ac4a905" />
-
-3. Replace the IP address with the IP address of your own **REST energy meter**. In this example, we replace `<IP-HOMEWIZARD-P1>` with `192.168.0.192`.
-
-   <img src="https://github.com/user-attachments/assets/e114baad-39f4-48c4-9347-2433ad3022df" />
-
+2. Edit your `configuration.yaml` file and add one of the **REST energy meter** configurations listed below. In this example, we use the **Zendure P1**.<img src="https://github.com/user-attachments/assets/5d902831-2196-4160-a0c3-add9ce3c938c" />
+<br><br>
+3. Replace the IP address with the IP address of your own **REST energy meter**. In this example, we replace `<IP-ZENDURE-P1>` with `192.168.0.192`.<img src="https://github.com/user-attachments/assets/ca7eb070-3eb6-4ba4-ad51-d630570fc6ec" />
+<br><br>
 4. Restart Home Assistant.
-5. The energy meter will now be available in Home Assistant under its unique ID. For example: `sensor.P1_Homewizard_API_V1`
+5. The energy meter will now be available in Home Assistant under its unique ID. For example: `sensor.P1_Zendure_API`
 6. You can now add this sensor to `input_text.home_energy_setting_meter_sensor` (Global) or `input_text.afwijkende_p1_sensor` (NL).
 
 ---
