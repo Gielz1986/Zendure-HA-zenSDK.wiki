@@ -1,3 +1,34 @@
+## #️⃣ Configuration and Restart
+
+1. Create a **backup** of your `configuration.yaml`.
+2. Edit your `configuration.yaml` file and add one of the **REST energy meter** configurations listed below. In this example, we use the **Homewizard P1 API V1**.
+
+   <img src="https://github.com/user-attachments/assets/4ed3d461-8988-4e76-83ab-15d10ac4a905" />
+
+3. Replace the IP address with the IP address of your own **REST energy meter**. In this example, we replace `<IP-HOMEWIZARD-P1>` with `192.168.0.192`.
+
+   <img src="https://github.com/user-attachments/assets/e114baad-39f4-48c4-9347-2433ad3022df" />
+
+4. Restart Home Assistant.
+5. The energy meter will now be available in Home Assistant under its unique ID. For example: `sensor.P1_Homewizard_API_V1`
+6. You can now add this sensor to `input_text.home_energy_setting_meter_sensor` (Global) or `input_text.afwijkende_p1_sensor` (NL).
+
+## HomeWizard P1 API V1
+
+```yaml
+rest:
+  - resource: "http://<IP-HOMEWIZARD-P1>/api/v1/data"
+    scan_interval: 10
+    sensor:
+      - name: "P1_Homewizard_API_V1"
+        unique_id: "P1_Homewizard_API_V1"
+```
+
+<img width="101" height="120" alt="HomeWizard P1 API V1" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
+
+
+
+
 ### Homewizard P1 API V1
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/047f7192-5374-4f91-85d0-3e58b56ba0c4" />
 
@@ -18,7 +49,8 @@ rest:
         device_class: power
 
 ```
-
+ 
+ 
 ### Homewizard P1 API V2
 <img width="101" height="120" alt="image" src="https://github.com/user-attachments/assets/2e737f7a-8e27-47e5-bda0-ecb56aaf1c55" />
 
