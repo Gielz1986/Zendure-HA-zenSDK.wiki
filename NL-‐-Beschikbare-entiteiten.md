@@ -131,6 +131,7 @@
 | Batterij Volgorde | **bijvoorbeeld 1;5;3;4;2** – hiermee bepaal je zelf een afwijkende volgorde van de batterijen. De juiste volgorde bepaal je mede aan de hand van `sensor.zendure_2400_ac_batterij_serienummers` en de sticker op de batterij(en). Op deze manier zullen de batterijtemperaturen en het laadpercentage de juiste volgorde hebben zoals die van de batterij(en) in de stapel.| 
 | **Configuratie (Dynamisch)** | **Informatie**|  
 | Dynamisch Nordpool Sensor               | bijvoorbeeld `sensor.nordpool_kwh_nl_eur_3_09_0` |
+| Dynamisch Export Correctie | Stel het aantal cent in dat tijdens het exporteren wordt afgetrokken. Deze waarde wordt gebruikt in de spreadberekening. |
 | Dynamisch Minimale Spread               | Gebruikt in modus **Dynamisch NOM**, **Dynamisch NOM (Duur)** en **Dynamisch Handelen**. Boven minimale spread laden |
 | Dynamisch 15 Minuten                    | Prijzen in 15 minuten ipv 1 uur prijzen |
 | **Configuratie (Dashboard)** | **Informatie**|  
