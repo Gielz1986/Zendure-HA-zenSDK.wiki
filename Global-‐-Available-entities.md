@@ -129,6 +129,7 @@
 | Battery Order | **e.g. 1;5;3;4;2** – Manually define battery order based on serial numbers and physical stacking |
 | **Configuration (Dynamic)** | **Information** |
 | Dynamic Nordpool Sensor | **e.g. sensor.nordpool_kwh_nl_eur_3_09_0** – Your Nordpool (HACS) sensor |
+| Dynamic Export Correction | Choose how much cents will be removed during export. This is used in the spread calculation. |
 | Dynamic Minimal Spread | **e.g. 25%** – Minimum price spread before dynamic charging/discharging activates |
 | Dynamic 15 Minutes Interval | Enable this if you want to use 15-minute intervals |
 | **Configuration (Dashboard)** | **Information** |
